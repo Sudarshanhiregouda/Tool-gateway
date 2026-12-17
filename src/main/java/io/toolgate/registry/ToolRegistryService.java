@@ -2,7 +2,8 @@ package io.toolgate.registry;
 
 import io.toolgate.embedding.Embedder;
 import org.springframework.stereotype.Service;
-import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.support.TransactionTemplate;
 
 import java.util.HashMap;
 import java.util.HashSet;
@@ -14,28 +15,31 @@ import java.util.regex.Pattern;
 
 @Service
 public class ToolRegistryService {
-    public static final String DEFAULT_NAMESPACE = "default";
     private static final Pattern SAFE_NAME = Pattern.compile("[A-Za-z0-9_.\\-]{1,128}");
 
     private final ToolRepository repository;
     private final Embedder embedder;
+    private final TransactionTemplate tx;
 
-    public ToolRegistryService(ToolRepository repository, Embedder embedder) {
+    public ToolRegistryService(ToolRepository repository, Embedder embedder, PlatformTransactionManager txManager) {
         this.repository = repository;
         this.embedder = embedder;
+        this.tx = new TransactionTemplate(txManager);
     }
 
     /**
      * Replaces the tool list of one MCP server: new and changed tools are written, tools the server no
      * longer lists are removed. Returns how many tools the server now has.
      */
-    @Transactional
     public int syncServer(String namespace, String server, List<ToolDefinition> tools) {
         return syncServer(namespace, server, tools, null);
     }
 
-    /** Same as {@link #syncServer(String, String, List)}, reusing embeddings from {@code cache} when given. */
-    @Transactional
+    /**
+     * Same as {@link #syncServer(String, String, List)}, reusing embeddings from {@code cache} when given.
+     * Embedding runs before the transaction opens, so a large server does not hold a database
+     * connection and row locks while the model works; only the writes are transactional.
+     */
     public int syncServer(String namespace, String server, List<ToolDefinition> tools,
                           Map<String, float[]> cache) {
         requireSafe("namespace", namespace);
@@ -49,8 +53,10 @@ public class ToolRegistryService {
         }
         List<String> texts = tools.stream().map(t -> t.searchText(server)).toList();
         List<float[]> vectors = cache == null ? embedder.embedAll(texts) : cached(texts, cache);
-        repository.upsertAll(namespace, server, tools, texts, vectors);
-        repository.deleteMissing(namespace, server, tools.stream().map(ToolDefinition::name).toList());
+        tx.executeWithoutResult(status -> {
+            repository.upsertAll(namespace, server, tools, texts, vectors);
+            repository.deleteMissing(namespace, server, tools.stream().map(ToolDefinition::name).toList());
+        });
         return tools.size();
     }
 

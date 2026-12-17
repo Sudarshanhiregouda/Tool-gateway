@@ -16,3 +16,9 @@ management:
     web:
       exposure:
         include: health,info,metrics
+
+app:
+  # tenant:key pairs, comma separated. Required: the service will not start without one.
+  # The tenant is the caller's namespace: it can only see and change its own tools.
+  api-keys: ${APP_API_KEYS:}
+  max-request-size: ${APP_MAX_REQUEST_SIZE:4MB}

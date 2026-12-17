@@ -24,7 +24,7 @@ Toolgate is the retrieval step as a service: a registry that mirrors each MCP se
 ```
 
 - **Registry sync.** `PUT` replaces one server's tool list in a single transaction: new tools are added, changed ones updated, removed ones deleted. Names are validated and duplicates rejected.
-- **Namespaces.** Every call takes an `X-Toolgate-Namespace` header, so each tenant or agent sees only its own tools.
+- **Namespaces.** Every call carries an `X-API-Key` header, and each key is one namespace, so each tenant or agent sees and changes only its own tools.
 - **Three search modes.** `keyword` (Postgres full text, OR query ranked by `ts_rank`), `vector` (MiniLM-L6-v2 embeddings, cosine distance in pgvector), and `hybrid` (reciprocal rank fusion of both, the default).
 - **Evaluation harness.** A Spring profile that loads a tool catalog into pools of a given size and reports Hit@1/5/10, MRR and latency per mode.
 
@@ -58,6 +58,8 @@ Latency was measured on a shared cloud VM and varies between runs (one earlier r
 ## Run it
 
 ```bash
+export APP_API_KEYS="team-a:$(openssl rand -hex 24)"   # namespace:key pairs, comma separated
+export KEY="${APP_API_KEYS#team-a:}"
 docker compose up --build
 ```
 
@@ -65,13 +67,13 @@ Then register a server's tools and search:
 
 ```bash
 curl -X PUT localhost:8080/api/servers/slack/tools \
-  -H 'Content-Type: application/json' \
+  -H "X-API-Key: $KEY" -H 'Content-Type: application/json' \
   -d '{"tools":[
         {"name":"send_message","description":"Send a message to a Slack channel.",
          "inputSchema":{"type":"object","properties":{"channel":{},"text":{}}}},
         {"name":"set_status","description":"Set the user'"'"'s Slack status."}]}'
 
-curl 'localhost:8080/api/tools/search?q=post+a+note+in+the+deploys+channel&k=3'
+curl -H "X-API-Key: $KEY" 'localhost:8080/api/tools/search?q=post+a+note+in+the+deploys+channel&k=3'
 ```
 
 ```json
@@ -82,10 +84,17 @@ curl 'localhost:8080/api/tools/search?q=post+a+note+in+the+deploys+channel&k=3'
 
 | Endpoint | What it does |
 |---|---|
-| `PUT /api/servers/{server}/tools` | Replace one MCP server's tools with the given list |
-| `GET /api/servers` | Servers and tool counts in the namespace |
+| `PUT /api/servers/{server}/tools` | Replace one MCP server's tools with the given list (up to 1,000) |
+| `GET /api/servers` | Servers and tool counts in the caller's namespace |
 | `GET /api/tools/search?q=&k=10&mode=hybrid` | Top k tools for a request (`keyword`, `vector` or `hybrid`) |
-| `DELETE /api/namespaces/{namespace}` | Remove every tool in a namespace |
+| `DELETE /api/namespaces/{namespace}` | Remove every tool in the caller's own namespace (403 for any other) |
+
+## Security and errors
+
+- **API keys.** Every call except `/actuator/health` and `/actuator/info` needs an `X-API-Key` header. Keys come from `APP_API_KEYS` as `namespace:key` pairs; the service refuses to start without one. Only SHA-256 hashes are kept in memory and comparison is constant time.
+- **Isolation.** The namespace is taken from the key, never from the request, so one tenant cannot read, overwrite or delete another's tools.
+- **Limits.** Bodies over `APP_MAX_REQUEST_SIZE` (default 4 MB) get 413, declared or chunked. A sync takes at most 1,000 tools, a query at most 1,000 characters, `k` at most 100. Embedding runs before the database transaction opens, so a large sync does not hold a connection or locks while the model works.
+- **Errors.** Every error is an RFC 9457 problem response. Validation errors list every bad field; unexpected errors are logged with an id and answered with a generic 500.
 
 ## Reproduce the benchmark
 

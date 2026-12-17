@@ -17,6 +17,8 @@ services:
     build: .
     environment:
       TOOLGATE_DB_URL: jdbc:postgresql://db:5432/toolgate
+      # namespace:key pairs. The default is for local use only; set your own for anything shared.
+      APP_API_KEYS: ${APP_API_KEYS:-team-a:local-dev-key-change-me}
     ports:
       - "8080:8080"
     depends_on:

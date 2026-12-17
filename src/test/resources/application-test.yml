@@ -3,3 +3,7 @@ spring:
     url: ${TOOLGATE_TEST_DB_URL:jdbc:postgresql://localhost:5432/toolgate_test}
     username: ${TOOLGATE_DB_USER:toolgate}
     password: ${TOOLGATE_DB_PASSWORD:toolgate}
+
+app:
+  api-keys: it-api:it-api-test-key-0001,other-team:other-team-test-key-0002
+  max-request-size: 256KB
