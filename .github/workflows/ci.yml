@@ -1,0 +1,33 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: toolgate_test
+          POSTGRES_USER: toolgate
+          POSTGRES_PASSWORD: toolgate
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U toolgate -d toolgate_test"
+          --health-interval 2s --health-timeout 3s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Unit and integration tests
+        run: mvn -B verify
+        env:
+          TOOLGATE_TEST_DB_URL: jdbc:postgresql://localhost:5432/toolgate_test

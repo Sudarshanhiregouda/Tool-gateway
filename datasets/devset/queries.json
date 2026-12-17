@@ -1,0 +1,3533 @@
+[
+ {
+  "id": "q0001",
+  "query": "create an issue in gh titled 'Login page crashes on Safari'",
+  "gold": [
+   "github/create_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0002",
+  "query": "what's still open on gh for the mobile team?",
+  "gold": [
+   "github/list_issues"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0003",
+  "query": "what does the item numbered 77 in the issue tracker actually say?",
+  "gold": [
+   "github/get_issue",
+   "gitlab/get_issue",
+   "jira/get_issue",
+   "linear/get_issue",
+   "asana/get_issue",
+   "trello/get_issue",
+   "clickup/get_issue",
+   "youtrack/get_issue"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0004",
+  "query": "update the priority of issue 310 in the issue tracker to high",
+  "gold": [
+   "github/update_issue",
+   "gitlab/update_issue",
+   "jira/update_issue",
+   "linear/update_issue",
+   "asana/update_issue",
+   "trello/update_issue",
+   "clickup/update_issue",
+   "youtrack/update_issue"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0005",
+  "query": "mark the issue tracker issue 88 done please",
+  "gold": [
+   "github/close_issue",
+   "gitlab/close_issue",
+   "jira/close_issue",
+   "linear/close_issue",
+   "asana/close_issue",
+   "trello/close_issue",
+   "clickup/close_issue",
+   "youtrack/close_issue"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0006",
+  "query": "let the folks on gh item 1200 know QA signed off",
+  "gold": [
+   "github/comment_on_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0007",
+  "query": "assign issue 99 in gh to priya",
+  "gold": [
+   "github/assign_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0008",
+  "query": "find anything in GitHub mentioning the redis outage",
+  "gold": [
+   "github/search_issues"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0009",
+  "query": "file GitHub item 66 under the security bucket",
+  "gold": [
+   "github/add_label"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0010",
+  "query": "can you log a bug in the issue tracker? checkout button does nothing",
+  "gold": [
+   "github/create_issue",
+   "gitlab/create_issue",
+   "jira/create_issue",
+   "linear/create_issue",
+   "asana/create_issue",
+   "trello/create_issue",
+   "clickup/create_issue",
+   "youtrack/create_issue"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0011",
+  "query": "show me everything nobody has finished yet in GitLab",
+  "gold": [
+   "gitlab/list_issues"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0012",
+  "query": "get details of issue 482 in GitLab",
+  "gold": [
+   "gitlab/get_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0013",
+  "query": "change the title on gitlab issue 55 to 'Fix timezone bug'",
+  "gold": [
+   "gitlab/update_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0014",
+  "query": "the crash in gitlab item 640 is sorted, wrap it up",
+  "gold": [
+   "gitlab/close_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0015",
+  "query": "add a comment to gitlab issue 17 saying the fix is deployed",
+  "gold": [
+   "gitlab/comment_on_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0016",
+  "query": "give gitlab issue 405 to rahul",
+  "gold": [
+   "gitlab/assign_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0017",
+  "query": "has anyone in GitLab already reported the dark mode flicker?",
+  "gold": [
+   "gitlab/search_issues"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0018",
+  "query": "add the label 'backend' to GitLab issue 73",
+  "gold": [
+   "gitlab/add_label"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0019",
+  "query": "we need to track that export job is slow, put it in Jira",
+  "gold": [
+   "jira/create_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0020",
+  "query": "list open tickets in jira assigned to me",
+  "gold": [
+   "jira/list_issues"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0021",
+  "query": "pull up Jira ticket 1129 for me",
+  "gold": [
+   "jira/get_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0022",
+  "query": "bump that Jira item 902 up, it's urgent now",
+  "gold": [
+   "jira/update_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0023",
+  "query": "close ticket 214 in the issue tracker as fixed",
+  "gold": [
+   "github/close_issue",
+   "gitlab/close_issue",
+   "jira/close_issue",
+   "linear/close_issue",
+   "asana/close_issue",
+   "trello/close_issue",
+   "clickup/close_issue",
+   "youtrack/close_issue"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0024",
+  "query": "reply on Jira ticket 341 that I'm looking into it",
+  "gold": [
+   "jira/comment_on_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0025",
+  "query": "make arjun the owner of JIRA item 230",
+  "gold": [
+   "jira/assign_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0026",
+  "query": "search JIRA tickets for 'payment timeout'",
+  "gold": [
+   "jira/search_issues"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0027",
+  "query": "tag jira ticket 512 as a regression",
+  "gold": [
+   "jira/add_label"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0028",
+  "query": "create an issue in linear titled 'Login page crashes on Safari'",
+  "gold": [
+   "linear/create_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0029",
+  "query": "what's still open on the issue tracker for the mobile team?",
+  "gold": [
+   "github/list_issues",
+   "gitlab/list_issues",
+   "jira/list_issues",
+   "linear/list_issues",
+   "asana/list_issues",
+   "trello/list_issues",
+   "clickup/list_issues",
+   "youtrack/list_issues"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0030",
+  "query": "what does the item numbered 77 in Linear actually say?",
+  "gold": [
+   "linear/get_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0031",
+  "query": "update the priority of issue 310 in Linear to high",
+  "gold": [
+   "linear/update_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0032",
+  "query": "mark linear issue 88 done please",
+  "gold": [
+   "linear/close_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0033",
+  "query": "let the folks on the issue tracker item 1200 know QA signed off",
+  "gold": [
+   "github/comment_on_issue",
+   "gitlab/comment_on_issue",
+   "jira/comment_on_issue",
+   "linear/comment_on_issue",
+   "asana/comment_on_issue",
+   "trello/comment_on_issue",
+   "clickup/comment_on_issue",
+   "youtrack/comment_on_issue"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0034",
+  "query": "assign issue 99 in the issue tracker to priya",
+  "gold": [
+   "github/assign_issue",
+   "gitlab/assign_issue",
+   "jira/assign_issue",
+   "linear/assign_issue",
+   "asana/assign_issue",
+   "trello/assign_issue",
+   "clickup/assign_issue",
+   "youtrack/assign_issue"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0035",
+  "query": "find anything in the issue tracker mentioning the redis outage",
+  "gold": [
+   "github/search_issues",
+   "gitlab/search_issues",
+   "jira/search_issues",
+   "linear/search_issues",
+   "asana/search_issues",
+   "trello/search_issues",
+   "clickup/search_issues",
+   "youtrack/search_issues"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0036",
+  "query": "file linear item 66 under the security bucket",
+  "gold": [
+   "linear/add_label"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0037",
+  "query": "can you log a bug in Asana? checkout button does nothing",
+  "gold": [
+   "asana/create_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0038",
+  "query": "show me everything nobody has finished yet in Asana",
+  "gold": [
+   "asana/list_issues"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0039",
+  "query": "get details of task 482 in Asana",
+  "gold": [
+   "asana/get_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0040",
+  "query": "change the title on the issue tracker task 55 to 'Fix timezone bug'",
+  "gold": [
+   "github/update_issue",
+   "gitlab/update_issue",
+   "jira/update_issue",
+   "linear/update_issue",
+   "asana/update_issue",
+   "trello/update_issue",
+   "clickup/update_issue",
+   "youtrack/update_issue"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0041",
+  "query": "the crash in Asana item 640 is sorted, wrap it up",
+  "gold": [
+   "asana/close_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0042",
+  "query": "add a comment to asana task 17 saying the fix is deployed",
+  "gold": [
+   "asana/comment_on_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0043",
+  "query": "give the issue tracker task 405 to rahul",
+  "gold": [
+   "github/assign_issue",
+   "gitlab/assign_issue",
+   "jira/assign_issue",
+   "linear/assign_issue",
+   "asana/assign_issue",
+   "trello/assign_issue",
+   "clickup/assign_issue",
+   "youtrack/assign_issue"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0044",
+  "query": "has anyone in Asana already reported the dark mode flicker?",
+  "gold": [
+   "asana/search_issues"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0045",
+  "query": "add the label 'backend' to Asana task 73",
+  "gold": [
+   "asana/add_label"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0046",
+  "query": "we need to track that export job is slow, put it in the trello board",
+  "gold": [
+   "trello/create_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0047",
+  "query": "list open cards in the issue tracker assigned to me",
+  "gold": [
+   "github/list_issues",
+   "gitlab/list_issues",
+   "jira/list_issues",
+   "linear/list_issues",
+   "asana/list_issues",
+   "trello/list_issues",
+   "clickup/list_issues",
+   "youtrack/list_issues"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0048",
+  "query": "pull up Trello card 1129 for me",
+  "gold": [
+   "trello/get_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0049",
+  "query": "bump that issue tracker item 902 up, it's urgent now",
+  "gold": [
+   "github/update_issue",
+   "gitlab/update_issue",
+   "jira/update_issue",
+   "linear/update_issue",
+   "asana/update_issue",
+   "trello/update_issue",
+   "clickup/update_issue",
+   "youtrack/update_issue"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0050",
+  "query": "close card 214 in the trello board as fixed",
+  "gold": [
+   "trello/close_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0051",
+  "query": "reply on the issue tracker card 341 that I'm looking into it",
+  "gold": [
+   "github/comment_on_issue",
+   "gitlab/comment_on_issue",
+   "jira/comment_on_issue",
+   "linear/comment_on_issue",
+   "asana/comment_on_issue",
+   "trello/comment_on_issue",
+   "clickup/comment_on_issue",
+   "youtrack/comment_on_issue"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0052",
+  "query": "make arjun the owner of the trello board item 230",
+  "gold": [
+   "trello/assign_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0053",
+  "query": "search the issue tracker cards for 'payment timeout'",
+  "gold": [
+   "github/search_issues",
+   "gitlab/search_issues",
+   "jira/search_issues",
+   "linear/search_issues",
+   "asana/search_issues",
+   "trello/search_issues",
+   "clickup/search_issues",
+   "youtrack/search_issues"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0054",
+  "query": "tag the trello board card 512 as a regression",
+  "gold": [
+   "trello/add_label"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0055",
+  "query": "create a task in ClickUp titled 'Login page crashes on Safari'",
+  "gold": [
+   "clickup/create_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0056",
+  "query": "what's still open on ClickUp for the mobile team?",
+  "gold": [
+   "clickup/list_issues"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0057",
+  "query": "what does the item numbered 77 in ClickUp actually say?",
+  "gold": [
+   "clickup/get_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0058",
+  "query": "update the priority of task 310 in ClickUp to high",
+  "gold": [
+   "clickup/update_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0059",
+  "query": "mark clickup task 88 done please",
+  "gold": [
+   "clickup/close_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0060",
+  "query": "assign task 99 in clickup to priya",
+  "gold": [
+   "clickup/assign_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0061",
+  "query": "file clickup item 66 under the security bucket",
+  "gold": [
+   "clickup/add_label"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0062",
+  "query": "show me everything nobody has finished yet in YouTrack",
+  "gold": [
+   "youtrack/list_issues"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0063",
+  "query": "get details of issue 482 in youtrack",
+  "gold": [
+   "youtrack/get_issue"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0064",
+  "query": "change the title on YouTrack issue 55 to 'Fix timezone bug'",
+  "gold": [
+   "youtrack/update_issue"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0065",
+  "query": "the crash in YouTrack item 640 is sorted, wrap it up",
+  "gold": [
+   "youtrack/close_issue"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0066",
+  "query": "add a comment to the issue tracker issue 17 saying the fix is deployed",
+  "gold": [
+   "github/comment_on_issue",
+   "gitlab/comment_on_issue",
+   "jira/comment_on_issue",
+   "linear/comment_on_issue",
+   "asana/comment_on_issue",
+   "trello/comment_on_issue",
+   "clickup/comment_on_issue",
+   "youtrack/comment_on_issue"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0067",
+  "query": "give the issue tracker issue 405 to rahul",
+  "gold": [
+   "github/assign_issue",
+   "gitlab/assign_issue",
+   "jira/assign_issue",
+   "linear/assign_issue",
+   "asana/assign_issue",
+   "trello/assign_issue",
+   "clickup/assign_issue",
+   "youtrack/assign_issue"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0068",
+  "query": "has anyone in YouTrack already reported the dark mode flicker?",
+  "gold": [
+   "youtrack/search_issues"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0069",
+  "query": "add the label 'backend' to the issue tracker issue 73",
+  "gold": [
+   "github/add_label",
+   "gitlab/add_label",
+   "jira/add_label",
+   "linear/add_label",
+   "asana/add_label",
+   "trello/add_label",
+   "clickup/add_label",
+   "youtrack/add_label"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0070",
+  "query": "send a message to the #release channel on slack saying the build is green",
+  "gold": [
+   "slack/send_message"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0071",
+  "query": "what channels do we have on the team chat?",
+  "gold": [
+   "slack/list_channels",
+   "teams/list_channels",
+   "discord/list_channels",
+   "mattermost/list_channels",
+   "telegram/list_channels",
+   "zulip/list_channels"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0072",
+  "query": "we need a fresh room on Slack for the launch war room",
+  "gold": [
+   "slack/create_channel"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0073",
+  "query": "reply in the slack thread about the outage with 'root cause found'",
+  "gold": [
+   "slack/reply_in_thread"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0074",
+  "query": "drop the screenshot into Slack for the design folks",
+  "gold": [
+   "slack/upload_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0075",
+  "query": "who said something about the offsite dates on the team chat?",
+  "gold": [
+   "slack/search_messages",
+   "teams/search_messages",
+   "discord/search_messages",
+   "mattermost/search_messages",
+   "telegram/search_messages",
+   "zulip/search_messages"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0076",
+  "query": "set my Slack status to 'in a meeting'",
+  "gold": [
+   "slack/set_status"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0077",
+  "query": "react with a tick on slack to sneha's message",
+  "gold": [
+   "slack/add_reaction"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0078",
+  "query": "ping the team on MS Teams that standup is moved to 11",
+  "gold": [
+   "teams/send_message"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0079",
+  "query": "which rooms exist over on MS Teams?",
+  "gold": [
+   "teams/list_channels"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0080",
+  "query": "create a the team chat channel called incident-42",
+  "gold": [
+   "slack/create_channel",
+   "teams/create_channel",
+   "discord/create_channel",
+   "mattermost/create_channel",
+   "telegram/create_channel",
+   "zulip/create_channel"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0081",
+  "query": "answer that Microsoft Teams thread from rohan, say yes",
+  "gold": [
+   "teams/reply_in_thread"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0082",
+  "query": "share the attached deck with the sales room on Microsoft Teams",
+  "gold": [
+   "teams/upload_file"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0083",
+  "query": "search the team chat messages for 'vpn password reset'",
+  "gold": [
+   "slack/search_messages",
+   "teams/search_messages",
+   "discord/search_messages",
+   "mattermost/search_messages",
+   "telegram/search_messages",
+   "zulip/search_messages"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0084",
+  "query": "put me as on vacation on Microsoft Teams",
+  "gold": [
+   "teams/set_status"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0085",
+  "query": "acknowledge karan's Microsoft Teams message with an emoji",
+  "gold": [
+   "teams/add_reaction"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0086",
+  "query": "tell everyone in the ops room on discord the deploy is done",
+  "gold": [
+   "discord/send_message"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0087",
+  "query": "list all channels in our Discord workspace",
+  "gold": [
+   "discord/list_channels"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0088",
+  "query": "spin up a new discord channel for the hackathon",
+  "gold": [
+   "discord/create_channel"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0089",
+  "query": "respond under the Discord post about lunch that I'm in",
+  "gold": [
+   "discord/reply_in_thread"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0090",
+  "query": "upload report.pdf to the finance channel on discord",
+  "gold": [
+   "discord/upload_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0091",
+  "query": "find where someone on discord posted the staging URL",
+  "gold": [
+   "discord/search_messages"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0092",
+  "query": "let people on Discord know I'm heads down till 3",
+  "gold": [
+   "discord/set_status"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0093",
+  "query": "add a thumbs up reaction to the last discord message",
+  "gold": [
+   "discord/add_reaction"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0094",
+  "query": "send a message to the #release channel on Mattermost saying the build is green",
+  "gold": [
+   "mattermost/send_message"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0095",
+  "query": "what channels do we have on mattermost?",
+  "gold": [
+   "mattermost/list_channels"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0096",
+  "query": "we need a fresh room on Mattermost for the launch war room",
+  "gold": [
+   "mattermost/create_channel"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0097",
+  "query": "reply in the mattermost thread about the outage with 'root cause found'",
+  "gold": [
+   "mattermost/reply_in_thread"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0098",
+  "query": "drop the screenshot into Mattermost for the design folks",
+  "gold": [
+   "mattermost/upload_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0099",
+  "query": "who said something about the offsite dates on mattermost?",
+  "gold": [
+   "mattermost/search_messages"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0100",
+  "query": "set my Mattermost status to 'in a meeting'",
+  "gold": [
+   "mattermost/set_status"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0101",
+  "query": "react with a tick on Mattermost to sneha's message",
+  "gold": [
+   "mattermost/add_reaction"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0102",
+  "query": "ping the team on tg that standup is moved to 11",
+  "gold": [
+   "telegram/send_message"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0103",
+  "query": "which rooms exist over on the team chat?",
+  "gold": [
+   "slack/list_channels",
+   "teams/list_channels",
+   "discord/list_channels",
+   "mattermost/list_channels",
+   "telegram/list_channels",
+   "zulip/list_channels"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0104",
+  "query": "create a telegram chat called incident-42",
+  "gold": [
+   "telegram/create_channel"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0105",
+  "query": "answer that tg thread from rohan, say yes",
+  "gold": [
+   "telegram/reply_in_thread"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0106",
+  "query": "share the attached deck with the sales room on Telegram",
+  "gold": [
+   "telegram/upload_file"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0107",
+  "query": "search tg messages for 'vpn password reset'",
+  "gold": [
+   "telegram/search_messages"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0108",
+  "query": "put me as on vacation on tg",
+  "gold": [
+   "telegram/set_status"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0109",
+  "query": "acknowledge karan's telegram message with an emoji",
+  "gold": [
+   "telegram/add_reaction"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0110",
+  "query": "tell everyone in the ops room on zulip the deploy is done",
+  "gold": [
+   "zulip/send_message"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0111",
+  "query": "list all streams in our zulip workspace",
+  "gold": [
+   "zulip/list_channels"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0112",
+  "query": "spin up a new zulip stream for the hackathon",
+  "gold": [
+   "zulip/create_channel"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0113",
+  "query": "respond under the Zulip post about lunch that I'm in",
+  "gold": [
+   "zulip/reply_in_thread"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0114",
+  "query": "upload report.pdf to the finance stream on the team chat",
+  "gold": [
+   "slack/upload_file",
+   "teams/upload_file",
+   "discord/upload_file",
+   "mattermost/upload_file",
+   "telegram/upload_file",
+   "zulip/upload_file"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0115",
+  "query": "find where someone on zulip posted the staging URL",
+  "gold": [
+   "zulip/search_messages"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0116",
+  "query": "let people on zulip know I'm heads down till 3",
+  "gold": [
+   "zulip/set_status"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0117",
+  "query": "add a thumbs up reaction to the last zulip message",
+  "gold": [
+   "zulip/add_reaction"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0118",
+  "query": "send an email from email to meera about the contract",
+  "gold": [
+   "gmail/send_email",
+   "outlook_mail/send_email",
+   "fastmail/send_email",
+   "protonmail/send_email"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0119",
+  "query": "find that mail in gmail with the flight booking",
+  "gold": [
+   "gmail/search_email"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0120",
+  "query": "what exactly did the recruiter say in Gmail?",
+  "gold": [
+   "gmail/read_email"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0121",
+  "query": "create a draft email in Gmail to the team about q3 goals",
+  "gold": [
+   "gmail/create_draft"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0122",
+  "query": "file that gmail mail under travel",
+  "gold": [
+   "gmail/move_to_folder"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0123",
+  "query": "I've seen those gmail notifications, make them not bold",
+  "gold": [
+   "gmail/mark_read"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0124",
+  "query": "shoot a quick mail via email to the landlord saying rent is paid",
+  "gold": [
+   "gmail/send_email",
+   "outlook_mail/send_email",
+   "fastmail/send_email",
+   "protonmail/send_email"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0125",
+  "query": "did the bank write to me on Outlook recently?",
+  "gold": [
+   "outlook_mail/search_email"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0126",
+  "query": "read email id 18c2 in outlook",
+  "gold": [
+   "outlook_mail/read_email"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0127",
+  "query": "write up a mail in outlook but don't send it yet",
+  "gold": [
+   "outlook_mail/create_draft"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0128",
+  "query": "get the newsletter out of my outlook inbox into reading",
+  "gold": [
+   "outlook_mail/move_to_folder"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0129",
+  "query": "mark all emails from github as read in email",
+  "gold": [
+   "gmail/mark_read",
+   "outlook_mail/mark_read",
+   "fastmail/mark_read",
+   "protonmail/mark_read"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0130",
+  "query": "let ravi know by fastmail that I'll miss friday's call",
+  "gold": [
+   "fastmail/send_email"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0131",
+  "query": "search Fastmail for emails from hr last month",
+  "gold": [
+   "fastmail/search_email"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0132",
+  "query": "open the latest mail in Fastmail from my manager",
+  "gold": [
+   "fastmail/read_email"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0133",
+  "query": "prepare something in fastmail for the client I can review later",
+  "gold": [
+   "fastmail/create_draft"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0134",
+  "query": "move this Fastmail email to the receipts folder",
+  "gold": [
+   "fastmail/move_to_folder"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0135",
+  "query": "clear the unread count on Fastmail",
+  "gold": [
+   "fastmail/mark_read"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0136",
+  "query": "send an email from Proton Mail to meera about the contract",
+  "gold": [
+   "protonmail/send_email"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0137",
+  "query": "find that mail in email with the flight booking",
+  "gold": [
+   "gmail/search_email",
+   "outlook_mail/search_email",
+   "fastmail/search_email",
+   "protonmail/search_email"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0138",
+  "query": "what exactly did the recruiter say in proton?",
+  "gold": [
+   "protonmail/read_email"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0139",
+  "query": "create a draft email in proton to the team about q3 goals",
+  "gold": [
+   "protonmail/create_draft"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0140",
+  "query": "file that proton mail under travel",
+  "gold": [
+   "protonmail/move_to_folder"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0141",
+  "query": "I've seen those protonmail notifications, make them not bold",
+  "gold": [
+   "protonmail/mark_read"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0142",
+  "query": "create an event in gcal tomorrow 3pm called design review",
+  "gold": [
+   "google_calendar/create_event"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0143",
+  "query": "what's on my google calendar tomorrow?",
+  "gold": [
+   "google_calendar/list_events"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0144",
+  "query": "is there any gap in Google Calendar where the team is all available?",
+  "gold": [
+   "google_calendar/find_free_slot"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0145",
+  "query": "move my 4pm event on gcal to 5pm",
+  "gold": [
+   "google_calendar/update_event"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0146",
+  "query": "drop the friday catchup from gcal",
+  "gold": [
+   "google_calendar/cancel_event"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0147",
+  "query": "put a dentist slot on my work calendar for friday 10am",
+  "gold": [
+   "outlook_calendar/create_event"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0148",
+  "query": "am I busy on the calendar monday morning?",
+  "gold": [
+   "google_calendar/list_events",
+   "outlook_calendar/list_events",
+   "calendly/list_events",
+   "cal_com/list_events"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0149",
+  "query": "find a free 30 minute slot on Outlook Calendar for me and anil",
+  "gold": [
+   "outlook_calendar/find_free_slot"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0150",
+  "query": "push the 1:1 on the calendar to thursday",
+  "gold": [
+   "google_calendar/update_event",
+   "outlook_calendar/update_event",
+   "calendly/update_event",
+   "cal_com/update_event"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0151",
+  "query": "we're not doing the retro anymore, take it off Outlook Calendar",
+  "gold": [
+   "outlook_calendar/cancel_event"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0152",
+  "query": "block thursday afternoon on calendly for the offsite planning",
+  "gold": [
+   "calendly/create_event"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0153",
+  "query": "list my bookings on Calendly for next week",
+  "gold": [
+   "calendly/list_events"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0154",
+  "query": "when can the three of us meet this week according to Calendly?",
+  "gold": [
+   "calendly/find_free_slot"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0155",
+  "query": "the sync on calendly should start half an hour later",
+  "gold": [
+   "calendly/update_event"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0156",
+  "query": "cancel tomorrow's booking on Calendly",
+  "gold": [
+   "calendly/cancel_event"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0157",
+  "query": "create a booking in cal.com tomorrow 3pm called design review",
+  "gold": [
+   "cal_com/create_event"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0158",
+  "query": "what's on my cal.com tomorrow?",
+  "gold": [
+   "cal_com/list_events"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0159",
+  "query": "is there any gap in Cal.com where the team is all available?",
+  "gold": [
+   "cal_com/find_free_slot"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0160",
+  "query": "move my 4pm booking on cal.com to 5pm",
+  "gold": [
+   "cal_com/update_event"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0161",
+  "query": "drop the friday catchup from Cal.com",
+  "gold": [
+   "cal_com/cancel_event"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0162",
+  "query": "upload backup.tar.gz to cloud storage",
+  "gold": [
+   "s3/upload_file",
+   "gcs/upload_file",
+   "azure_blob/upload_file",
+   "dropbox/upload_file",
+   "google_drive/upload_file",
+   "onedrive/upload_file",
+   "box/upload_file"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0163",
+  "query": "grab the logo png off s3",
+  "gold": [
+   "s3/download_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0164",
+  "query": "show me what we've stored under exports on s3",
+  "gold": [
+   "s3/list_files"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0165",
+  "query": "delete old_dump.sql from Amazon S3",
+  "gold": [
+   "s3/delete_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0166",
+  "query": "send me a link to the deck on s3",
+  "gold": [
+   "s3/share_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0167",
+  "query": "set up a place on s3 to keep the onboarding docs",
+  "gold": [
+   "s3/create_folder"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0168",
+  "query": "put the invoice pdf on gcs",
+  "gold": [
+   "gcs/upload_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0169",
+  "query": "I need a local copy of the contract that lives in gcs",
+  "gold": [
+   "gcs/download_file"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0170",
+  "query": "list objects in the photos folder on cloud storage",
+  "gold": [
+   "gcs/list_files"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0171",
+  "query": "remove the test objects from cloud storage",
+  "gold": [
+   "s3/delete_file",
+   "gcs/delete_file",
+   "azure_blob/delete_file",
+   "dropbox/delete_file",
+   "google_drive/delete_file",
+   "onedrive/delete_file",
+   "box/delete_file"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0172",
+  "query": "let the auditor see the q2 folder on gcs",
+  "gold": [
+   "gcs/share_file"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0173",
+  "query": "create a folder called 2027 on Google Cloud Storage",
+  "gold": [
+   "gcs/create_folder"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0174",
+  "query": "get this spreadsheet onto blob storage so others can grab it",
+  "gold": [
+   "azure_blob/upload_file"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0175",
+  "query": "download the blob reports/q3.csv from blob storage",
+  "gold": [
+   "azure_blob/download_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0176",
+  "query": "what's inside the shared folder on cloud storage?",
+  "gold": [
+   "s3/list_files",
+   "gcs/list_files",
+   "azure_blob/list_files",
+   "dropbox/list_files",
+   "google_drive/list_files",
+   "onedrive/list_files",
+   "box/list_files"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0177",
+  "query": "get rid of last year's temp exports on cloud storage",
+  "gold": [
+   "s3/delete_file",
+   "gcs/delete_file",
+   "azure_blob/delete_file",
+   "dropbox/delete_file",
+   "google_drive/delete_file",
+   "onedrive/delete_file",
+   "box/delete_file"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0178",
+  "query": "share the budget blob on Azure Blob Storage with neha as viewer",
+  "gold": [
+   "azure_blob/share_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0179",
+  "query": "make a new directory on cloud storage for the client",
+  "gold": [
+   "s3/create_folder",
+   "gcs/create_folder",
+   "azure_blob/create_folder",
+   "dropbox/create_folder",
+   "google_drive/create_folder",
+   "onedrive/create_folder",
+   "box/create_folder"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0180",
+  "query": "upload backup.tar.gz to Dropbox",
+  "gold": [
+   "dropbox/upload_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0181",
+  "query": "grab the logo png off dropbox",
+  "gold": [
+   "dropbox/download_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0182",
+  "query": "show me what we've stored under exports on cloud storage",
+  "gold": [
+   "s3/list_files",
+   "gcs/list_files",
+   "azure_blob/list_files",
+   "dropbox/list_files",
+   "google_drive/list_files",
+   "onedrive/list_files",
+   "box/list_files"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0183",
+  "query": "delete old_dump.sql from dropbox",
+  "gold": [
+   "dropbox/delete_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0184",
+  "query": "send me a link to the deck on cloud storage",
+  "gold": [
+   "s3/share_file",
+   "gcs/share_file",
+   "azure_blob/share_file",
+   "dropbox/share_file",
+   "google_drive/share_file",
+   "onedrive/share_file",
+   "box/share_file"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0185",
+  "query": "set up a place on cloud storage to keep the onboarding docs",
+  "gold": [
+   "s3/create_folder",
+   "gcs/create_folder",
+   "azure_blob/create_folder",
+   "dropbox/create_folder",
+   "google_drive/create_folder",
+   "onedrive/create_folder",
+   "box/create_folder"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0186",
+  "query": "put the invoice pdf on google drive",
+  "gold": [
+   "google_drive/upload_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0187",
+  "query": "I need a local copy of the contract that lives in drive",
+  "gold": [
+   "google_drive/download_file"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0188",
+  "query": "list files in the photos folder on Google Drive",
+  "gold": [
+   "google_drive/list_files"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0189",
+  "query": "remove the test files from gdrive",
+  "gold": [
+   "google_drive/delete_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0190",
+  "query": "let the auditor see the q2 folder on google drive",
+  "gold": [
+   "google_drive/share_file"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0191",
+  "query": "create a folder called 2027 on gdrive",
+  "gold": [
+   "google_drive/create_folder"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0192",
+  "query": "get this spreadsheet onto onedrive so others can grab it",
+  "gold": [
+   "onedrive/upload_file"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0193",
+  "query": "download the file reports/q3.csv from OneDrive",
+  "gold": [
+   "onedrive/download_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0194",
+  "query": "share the budget file on OneDrive with neha as viewer",
+  "gold": [
+   "onedrive/share_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0195",
+  "query": "make a new directory on OneDrive for the client",
+  "gold": [
+   "onedrive/create_folder"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0196",
+  "query": "upload backup.tar.gz to our box account",
+  "gold": [
+   "box/upload_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0197",
+  "query": "grab the logo png off box.com",
+  "gold": [
+   "box/download_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0198",
+  "query": "show me what we've stored under exports on box.com",
+  "gold": [
+   "box/list_files"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0199",
+  "query": "delete old_dump.sql from box.com",
+  "gold": [
+   "box/delete_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0200",
+  "query": "send me a link to the deck on box.com",
+  "gold": [
+   "box/share_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0201",
+  "query": "set up a place on our box account to keep the onboarding docs",
+  "gold": [
+   "box/create_folder"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0202",
+  "query": "run a query on pg to count signups per day",
+  "gold": [
+   "postgres/run_query"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0203",
+  "query": "what tables exist in the analytics db on pg?",
+  "gold": [
+   "postgres/list_tables"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0204",
+  "query": "what fields are stored for each event in postgres?",
+  "gold": [
+   "postgres/describe_table"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0205",
+  "query": "insert these 3 rows into the leads table on postgres",
+  "gold": [
+   "postgres/insert_rows"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0206",
+  "query": "dump last month's events from the database into a spreadsheet file",
+  "gold": [
+   "postgres/export_csv",
+   "mysql/export_csv",
+   "mongodb/export_csv",
+   "bigquery/export_csv",
+   "snowflake/export_csv",
+   "dynamodb/export_csv"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0207",
+  "query": "how many users joined last week? check mysql",
+  "gold": [
+   "mysql/run_query"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0208",
+  "query": "which datasets do we keep in mysql?",
+  "gold": [
+   "mysql/list_tables"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0209",
+  "query": "describe the users table in MySQL",
+  "gold": [
+   "mysql/describe_table"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0210",
+  "query": "add a new record for acme to MySQL",
+  "gold": [
+   "mysql/insert_rows"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0211",
+  "query": "give me MySQL data I can open in excel",
+  "gold": [
+   "mysql/export_csv"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0212",
+  "query": "pull the top 10 customers by orders from mongo",
+  "gold": [
+   "mongodb/run_query"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0213",
+  "query": "list all collections in MongoDB",
+  "gold": [
+   "mongodb/list_tables"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0214",
+  "query": "what columns does the orders collection have in mongo?",
+  "gold": [
+   "mongodb/describe_table"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0215",
+  "query": "save this survey response into mongodb",
+  "gold": [
+   "mongodb/insert_rows"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0216",
+  "query": "export the sessions collection from mongo to csv",
+  "gold": [
+   "mongodb/export_csv"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0217",
+  "query": "run a query on the database to count signups per day",
+  "gold": [
+   "postgres/run_query",
+   "mysql/run_query",
+   "mongodb/run_query",
+   "bigquery/run_query",
+   "snowflake/run_query",
+   "dynamodb/run_query"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0218",
+  "query": "what tables exist in the analytics db on bq?",
+  "gold": [
+   "bigquery/list_tables"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0219",
+  "query": "what fields are stored for each event in bigquery?",
+  "gold": [
+   "bigquery/describe_table"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0220",
+  "query": "insert these 3 rows into the leads table on the database",
+  "gold": [
+   "postgres/insert_rows",
+   "mysql/insert_rows",
+   "mongodb/insert_rows",
+   "bigquery/insert_rows",
+   "snowflake/insert_rows",
+   "dynamodb/insert_rows"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0221",
+  "query": "dump last month's events from BigQuery into a spreadsheet file",
+  "gold": [
+   "bigquery/export_csv"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0222",
+  "query": "how many users joined last week? check snowflake",
+  "gold": [
+   "snowflake/run_query"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0223",
+  "query": "which datasets do we keep in snowflake?",
+  "gold": [
+   "snowflake/list_tables"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0224",
+  "query": "describe the users table in snowflake",
+  "gold": [
+   "snowflake/describe_table"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0225",
+  "query": "add a new record for acme to snowflake",
+  "gold": [
+   "snowflake/insert_rows"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0226",
+  "query": "give me Snowflake data I can open in excel",
+  "gold": [
+   "snowflake/export_csv"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0227",
+  "query": "pull the top 10 customers by orders from DynamoDB",
+  "gold": [
+   "dynamodb/run_query"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0228",
+  "query": "list all tables in dynamo",
+  "gold": [
+   "dynamodb/list_tables"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0229",
+  "query": "what columns does the orders table have in dynamodb?",
+  "gold": [
+   "dynamodb/describe_table"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0230",
+  "query": "save this survey response into dynamo",
+  "gold": [
+   "dynamodb/insert_rows"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0231",
+  "query": "export the sessions table from the database to csv",
+  "gold": [
+   "postgres/export_csv",
+   "mysql/export_csv",
+   "mongodb/export_csv",
+   "bigquery/export_csv",
+   "snowflake/export_csv",
+   "dynamodb/export_csv"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0232",
+  "query": "query p95 latency for the checkout service in monitoring over the last hour",
+  "gold": [
+   "datadog/query_metrics",
+   "grafana/query_metrics",
+   "pagerduty/query_metrics",
+   "sentry/query_metrics",
+   "new_relic/query_metrics",
+   "prometheus/query_metrics"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0233",
+  "query": "anything red on datadog right now?",
+  "gold": [
+   "datadog/list_alerts"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0234",
+  "query": "stop datadog paging me about the db, I'm handling it",
+  "gold": [
+   "datadog/acknowledge_alert"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0235",
+  "query": "create a sev2 incident in monitoring for login failures",
+  "gold": [
+   "datadog/create_incident",
+   "grafana/create_incident",
+   "pagerduty/create_incident",
+   "sentry/create_incident",
+   "new_relic/create_incident",
+   "prometheus/create_incident"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0236",
+  "query": "show me what blew up in monitoring event 771",
+  "gold": [
+   "datadog/get_error_details",
+   "grafana/get_error_details",
+   "pagerduty/get_error_details",
+   "sentry/get_error_details",
+   "new_relic/get_error_details",
+   "prometheus/get_error_details"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0237",
+  "query": "keep monitoring quiet about staging until tomorrow",
+  "gold": [
+   "datadog/mute_alert",
+   "grafana/mute_alert",
+   "pagerduty/mute_alert",
+   "sentry/mute_alert",
+   "new_relic/mute_alert",
+   "prometheus/mute_alert"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0238",
+  "query": "how's cpu on the api pods looking in grafana?",
+  "gold": [
+   "grafana/query_metrics"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0239",
+  "query": "is something broken according to monitoring?",
+  "gold": [
+   "datadog/list_alerts",
+   "grafana/list_alerts",
+   "pagerduty/list_alerts",
+   "sentry/list_alerts",
+   "new_relic/list_alerts",
+   "prometheus/list_alerts"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0240",
+  "query": "acknowledge alert 5521 in Grafana",
+  "gold": [
+   "grafana/acknowledge_alert"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0241",
+  "query": "open an incident on Grafana, payments are down",
+  "gold": [
+   "grafana/create_incident"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0242",
+  "query": "why did that null pointer happen? details from monitoring",
+  "gold": [
+   "datadog/get_error_details",
+   "grafana/get_error_details",
+   "pagerduty/get_error_details",
+   "sentry/get_error_details",
+   "new_relic/get_error_details",
+   "prometheus/get_error_details"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0243",
+  "query": "mute the memory alert in monitoring for 2 hours",
+  "gold": [
+   "datadog/mute_alert",
+   "grafana/mute_alert",
+   "pagerduty/mute_alert",
+   "sentry/mute_alert",
+   "new_relic/mute_alert",
+   "prometheus/mute_alert"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0244",
+  "query": "has error volume gone up since the deploy? check PagerDuty",
+  "gold": [
+   "pagerduty/query_metrics"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0245",
+  "query": "list firing incidents in monitoring",
+  "gold": [
+   "datadog/list_alerts",
+   "grafana/list_alerts",
+   "pagerduty/list_alerts",
+   "sentry/list_alerts",
+   "new_relic/list_alerts",
+   "prometheus/list_alerts"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0246",
+  "query": "ack the disk incident on PagerDuty, I'm on it",
+  "gold": [
+   "pagerduty/acknowledge_alert"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0247",
+  "query": "we have an outage, get it going in pagerduty so people get paged",
+  "gold": [
+   "pagerduty/create_incident"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0248",
+  "query": "get the stack trace for error 9f3a in PagerDuty",
+  "gold": [
+   "pagerduty/get_error_details"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0249",
+  "query": "silence PagerDuty during the maintenance window",
+  "gold": [
+   "pagerduty/mute_alert"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0250",
+  "query": "query p95 latency for the checkout service in sentry over the last hour",
+  "gold": [
+   "sentry/query_metrics"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0251",
+  "query": "anything red on monitoring right now?",
+  "gold": [
+   "datadog/list_alerts",
+   "grafana/list_alerts",
+   "pagerduty/list_alerts",
+   "sentry/list_alerts",
+   "new_relic/list_alerts",
+   "prometheus/list_alerts"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0252",
+  "query": "stop monitoring paging me about the db, I'm handling it",
+  "gold": [
+   "datadog/acknowledge_alert",
+   "grafana/acknowledge_alert",
+   "pagerduty/acknowledge_alert",
+   "sentry/acknowledge_alert",
+   "new_relic/acknowledge_alert",
+   "prometheus/acknowledge_alert"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0253",
+  "query": "create a sev2 incident in Sentry for login failures",
+  "gold": [
+   "sentry/create_incident"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0254",
+  "query": "show me what blew up in sentry event 771",
+  "gold": [
+   "sentry/get_error_details"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0255",
+  "query": "keep sentry quiet about staging until tomorrow",
+  "gold": [
+   "sentry/mute_alert"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0256",
+  "query": "how's cpu on the api pods looking in new relic?",
+  "gold": [
+   "new_relic/query_metrics"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0257",
+  "query": "is something broken according to new relic?",
+  "gold": [
+   "new_relic/list_alerts"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0258",
+  "query": "acknowledge alert 5521 in New Relic",
+  "gold": [
+   "new_relic/acknowledge_alert"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0259",
+  "query": "open an incident on new relic, payments are down",
+  "gold": [
+   "new_relic/create_incident"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0260",
+  "query": "why did that null pointer happen? details from new relic",
+  "gold": [
+   "new_relic/get_error_details"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0261",
+  "query": "mute the memory alert in newrelic for 2 hours",
+  "gold": [
+   "new_relic/mute_alert"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0262",
+  "query": "has error volume gone up since the deploy? check prometheus",
+  "gold": [
+   "prometheus/query_metrics"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0263",
+  "query": "list firing alerts in prometheus",
+  "gold": [
+   "prometheus/list_alerts"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0264",
+  "query": "ack the disk alert on prometheus, I'm on it",
+  "gold": [
+   "prometheus/acknowledge_alert"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0265",
+  "query": "we have an outage, get it going in Prometheus so people get paged",
+  "gold": [
+   "prometheus/create_incident"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0266",
+  "query": "get the stack trace for error 9f3a in prom",
+  "gold": [
+   "prometheus/get_error_details"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0267",
+  "query": "silence prometheus during the maintenance window",
+  "gold": [
+   "prometheus/mute_alert"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0268",
+  "query": "trigger a workflow run on GitHub Actions for the main branch",
+  "gold": [
+   "github_actions/trigger_build"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0269",
+  "query": "is the github actions workflow run for my PR green yet?",
+  "gold": [
+   "github_actions/get_build_status"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0270",
+  "query": "what did the deploy step print on GitHub Actions?",
+  "gold": [
+   "github_actions/get_build_logs"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0271",
+  "query": "cancel GitHub Actions workflow run 2201",
+  "gold": [
+   "github_actions/cancel_build"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0272",
+  "query": "ship the api to prod via CI",
+  "gold": [
+   "github_actions/deploy_app",
+   "jenkins/deploy_app",
+   "gitlab_ci/deploy_app",
+   "circleci/deploy_app",
+   "argocd/deploy_app"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0273",
+  "query": "kick off Jenkins for feature/login",
+  "gold": [
+   "jenkins/trigger_build"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0274",
+  "query": "did last night's jenkins job pass?",
+  "gold": [
+   "jenkins/get_build_status"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0275",
+  "query": "fetch logs for CI build 4410",
+  "gold": [
+   "github_actions/get_build_logs",
+   "jenkins/get_build_logs",
+   "gitlab_ci/get_build_logs",
+   "circleci/get_build_logs",
+   "argocd/get_build_logs"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0276",
+  "query": "stop the stuck build on jenkins",
+  "gold": [
+   "jenkins/cancel_build"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0277",
+  "query": "roll the new release out to production using Jenkins",
+  "gold": [
+   "jenkins/deploy_app"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0278",
+  "query": "rerun the release from scratch on GitLab CI",
+  "gold": [
+   "gitlab_ci/trigger_build"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0279",
+  "query": "get the status of pipeline 3381 on gitlab pipelines",
+  "gold": [
+   "gitlab_ci/get_build_status"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0280",
+  "query": "show me why the tests failed on gitlab ci",
+  "gold": [
+   "gitlab_ci/get_build_logs"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0281",
+  "query": "kill whatever GitLab CI is doing on the old branch",
+  "gold": [
+   "gitlab_ci/cancel_build"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0282",
+  "query": "deploy version 2.3.1 to staging with gitlab ci",
+  "gold": [
+   "gitlab_ci/deploy_app"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0283",
+  "query": "trigger a pipeline on circleci for the main branch",
+  "gold": [
+   "circleci/trigger_build"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0284",
+  "query": "is the circleci pipeline for my PR green yet?",
+  "gold": [
+   "circleci/get_build_status"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0285",
+  "query": "what did the deploy step print on circle?",
+  "gold": [
+   "circleci/get_build_logs"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0286",
+  "query": "cancel circle pipeline 2201",
+  "gold": [
+   "circleci/cancel_build"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0287",
+  "query": "ship the api to prod via circleci",
+  "gold": [
+   "circleci/deploy_app"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0288",
+  "query": "kick off CI for feature/login",
+  "gold": [
+   "github_actions/trigger_build",
+   "jenkins/trigger_build",
+   "gitlab_ci/trigger_build",
+   "circleci/trigger_build",
+   "argocd/trigger_build"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0289",
+  "query": "did last night's CI job pass?",
+  "gold": [
+   "github_actions/get_build_status",
+   "jenkins/get_build_status",
+   "gitlab_ci/get_build_status",
+   "circleci/get_build_status",
+   "argocd/get_build_status"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0290",
+  "query": "fetch logs for argocd sync 4410",
+  "gold": [
+   "argocd/get_build_logs"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0291",
+  "query": "stop the stuck sync on CI",
+  "gold": [
+   "github_actions/cancel_build",
+   "jenkins/cancel_build",
+   "gitlab_ci/cancel_build",
+   "circleci/cancel_build",
+   "argocd/cancel_build"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0292",
+  "query": "roll the new release out to production using argo",
+  "gold": [
+   "argocd/deploy_app"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0293",
+  "query": "list running instances in ec2",
+  "gold": [
+   "aws_ec2/list_resources"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0294",
+  "query": "bring the build box back up on aws",
+  "gold": [
+   "aws_ec2/start_resource"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0295",
+  "query": "nobody uses the demo machine on ec2, power it off",
+  "gold": [
+   "aws_ec2/stop_resource"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0296",
+  "query": "get logs from instance api-1 on the cloud",
+  "gold": [
+   "aws_ec2/get_resource_logs",
+   "gcp_compute/get_resource_logs",
+   "azure_vm/get_resource_logs",
+   "kubernetes/get_resource_logs"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0297",
+  "query": "give the api more capacity on aws",
+  "gold": [
+   "aws_ec2/scale_resource"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0298",
+  "query": "what's running on gce in mumbai?",
+  "gold": [
+   "gcp_compute/list_resources"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0299",
+  "query": "turn the test server on again in gcp compute",
+  "gold": [
+   "gcp_compute/start_resource"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0300",
+  "query": "stop VM batch-7 on gcp compute",
+  "gold": [
+   "gcp_compute/stop_resource"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0301",
+  "query": "tail the worker logs on the cloud",
+  "gold": [
+   "aws_ec2/get_resource_logs",
+   "gcp_compute/get_resource_logs",
+   "azure_vm/get_resource_logs",
+   "kubernetes/get_resource_logs"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0302",
+  "query": "we expect a traffic spike, add more copies of the web tier in gce",
+  "gold": [
+   "gcp_compute/scale_resource"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0303",
+  "query": "how many machines do we have up in azure vms?",
+  "gold": [
+   "azure_vm/list_resources"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0304",
+  "query": "start VM web-02 in Azure Virtual Machines",
+  "gold": [
+   "azure_vm/start_resource"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0305",
+  "query": "shut down the gpu box on azure to save money",
+  "gold": [
+   "azure_vm/stop_resource"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0306",
+  "query": "what has the scheduler printed lately on the cloud?",
+  "gold": [
+   "aws_ec2/get_resource_logs",
+   "gcp_compute/get_resource_logs",
+   "azure_vm/get_resource_logs",
+   "kubernetes/get_resource_logs"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0307",
+  "query": "scale the checkout VM on Azure Virtual Machines to 6 replicas",
+  "gold": [
+   "azure_vm/scale_resource"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0308",
+  "query": "list running deployments in the cloud",
+  "gold": [
+   "aws_ec2/list_resources",
+   "gcp_compute/list_resources",
+   "azure_vm/list_resources",
+   "kubernetes/list_resources"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0309",
+  "query": "bring the build box back up on k8s",
+  "gold": [
+   "kubernetes/start_resource"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0310",
+  "query": "nobody uses the demo machine on k8s, power it off",
+  "gold": [
+   "kubernetes/stop_resource"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0311",
+  "query": "get logs from deployment api-1 on the cluster",
+  "gold": [
+   "kubernetes/get_resource_logs"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0312",
+  "query": "give the api more capacity on kubernetes",
+  "gold": [
+   "kubernetes/scale_resource"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0313",
+  "query": "create a Notion page titled 'Q1 roadmap'",
+  "gold": [
+   "notion/create_page"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0314",
+  "query": "find the Notion page about the leave policy",
+  "gold": [
+   "notion/search_pages"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0315",
+  "query": "what does our Notion say about expense limits?",
+  "gold": [
+   "notion/get_page"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0316",
+  "query": "update the Notion page 'team contacts' with my new number",
+  "gold": [
+   "notion/update_page"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0317",
+  "query": "start a new page in Confluence for meeting notes",
+  "gold": [
+   "confluence/create_page"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0318",
+  "query": "where did we write up the architecture decision? check Confluence",
+  "gold": [
+   "confluence/search_pages"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0319",
+  "query": "get the content of Confluence page 'release process'",
+  "gold": [
+   "confluence/get_page"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0320",
+  "query": "add today's decisions to the the wiki notes",
+  "gold": [
+   "notion/update_page",
+   "confluence/update_page",
+   "google_docs/update_page",
+   "coda/update_page"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0321",
+  "query": "write down the onboarding checklist somewhere in Google Docs",
+  "gold": [
+   "google_docs/create_page"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0322",
+  "query": "search Google Docs for the on-call runbook",
+  "gold": [
+   "google_docs/search_pages"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0323",
+  "query": "open the gdocs document with the interview questions",
+  "gold": [
+   "google_docs/get_page"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0324",
+  "query": "fix the outdated steps in the setup guide on the wiki",
+  "gold": [
+   "notion/update_page",
+   "confluence/update_page",
+   "google_docs/update_page",
+   "coda/update_page"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0325",
+  "query": "create a the wiki doc titled 'Q1 roadmap'",
+  "gold": [
+   "notion/create_page",
+   "confluence/create_page",
+   "google_docs/create_page",
+   "coda/create_page"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0326",
+  "query": "find the Coda doc about the leave policy",
+  "gold": [
+   "coda/search_pages"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0327",
+  "query": "what does our Coda say about expense limits?",
+  "gold": [
+   "coda/get_page"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0328",
+  "query": "update the coda doc 'team contacts' with my new number",
+  "gold": [
+   "coda/update_page"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0329",
+  "query": "search the web with Brave Search for spring boot 3 migration guide",
+  "gold": [
+   "brave_search/web_search"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0330",
+  "query": "any headlines today on the web about the monsoon?",
+  "gold": [
+   "brave_search/news_search",
+   "google_search/news_search",
+   "bing_search/news_search",
+   "tavily/news_search"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0331",
+  "query": "I need some visuals of the taj mahal at night from the web",
+  "gold": [
+   "brave_search/image_search",
+   "google_search/image_search",
+   "bing_search/image_search",
+   "tavily/image_search"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0332",
+  "query": "Google Search the best biryani places in hyderabad",
+  "gold": [
+   "google_search/web_search"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0333",
+  "query": "what are papers saying about the chip shortage? use Google Search",
+  "gold": [
+   "google_search/news_search"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0334",
+  "query": "image search on google for isometric server icons",
+  "gold": [
+   "google_search/image_search"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0335",
+  "query": "look up on bing what jdk 21 virtual threads are",
+  "gold": [
+   "bing_search/web_search"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0336",
+  "query": "search news on bing about the rbi rate decision",
+  "gold": [
+   "bing_search/news_search"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0337",
+  "query": "find me pictures of a red panda via Bing",
+  "gold": [
+   "bing_search/image_search"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0338",
+  "query": "search the web with tavily for spring boot 3 migration guide",
+  "gold": [
+   "tavily/web_search"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0339",
+  "query": "any headlines today on Tavily about the monsoon?",
+  "gold": [
+   "tavily/news_search"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0340",
+  "query": "I need some visuals of the taj mahal at night from tavily",
+  "gold": [
+   "tavily/image_search"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0341",
+  "query": "geocode 'MG Road, Bengaluru' with maps",
+  "gold": [
+   "google_maps/geocode_address"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0342",
+  "query": "how do I drive to mysuru? use maps",
+  "gold": [
+   "google_maps/get_directions"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0343",
+  "query": "somewhere to eat close to the venue, look on maps",
+  "gold": [
+   "google_maps/find_nearby_places"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0344",
+  "query": "get coordinates for the office address from maps",
+  "gold": [
+   "google_maps/geocode_address",
+   "mapbox/geocode_address",
+   "here_maps/geocode_address"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0345",
+  "query": "what's the best way to get to whitefield by metro per maps?",
+  "gold": [
+   "google_maps/get_directions",
+   "mapbox/get_directions",
+   "here_maps/get_directions"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0346",
+  "query": "find coffee shops near hsr layout on Mapbox",
+  "gold": [
+   "mapbox/find_nearby_places"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0347",
+  "query": "where exactly on the globe is koramangala 5th block? use HERE",
+  "gold": [
+   "here_maps/geocode_address"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0348",
+  "query": "get directions from indiranagar to the airport on here maps",
+  "gold": [
+   "here_maps/get_directions"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0349",
+  "query": "any pharmacies open around me? check maps",
+  "gold": [
+   "google_maps/find_nearby_places",
+   "mapbox/find_nearby_places",
+   "here_maps/find_nearby_places"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0350",
+  "query": "current weather in pune from OpenWeather",
+  "gold": [
+   "openweather/current_weather"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0351",
+  "query": "will it rain in bengaluru this weekend? OpenWeather",
+  "gold": [
+   "openweather/weather_forecast"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0352",
+  "query": "how hot is it in chennai right now? the weather service",
+  "gold": [
+   "openweather/current_weather",
+   "weatherapi/current_weather",
+   "accuweather/current_weather"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0353",
+  "query": "should I plan the trek for saturday or sunday? check WeatherAPI",
+  "gold": [
+   "weatherapi/weather_forecast"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0354",
+  "query": "do I need a jacket outside in delhi now? ask accuweather",
+  "gold": [
+   "accuweather/current_weather"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0355",
+  "query": "5 day forecast for goa from accuweather",
+  "gold": [
+   "accuweather/weather_forecast"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0356",
+  "query": "create a contact in the CRM for asha at globex",
+  "gold": [
+   "salesforce/create_contact",
+   "hubspot/create_contact",
+   "zoho_crm/create_contact",
+   "pipedrive/create_contact"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0357",
+  "query": "do we know anyone at wayne enterprises? check salesforce",
+  "gold": [
+   "salesforce/search_contacts"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0358",
+  "query": "record that I met the cto today in Salesforce",
+  "gold": [
+   "salesforce/log_activity"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0359",
+  "query": "add the guy I met at the conference to HubSpot",
+  "gold": [
+   "hubspot/create_contact"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0360",
+  "query": "who's our point person at the hospital chain in the CRM?",
+  "gold": [
+   "salesforce/search_contacts",
+   "hubspot/search_contacts",
+   "zoho_crm/search_contacts",
+   "pipedrive/search_contacts"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0361",
+  "query": "log a call with asha in the CRM",
+  "gold": [
+   "salesforce/log_activity",
+   "hubspot/log_activity",
+   "zoho_crm/log_activity",
+   "pipedrive/log_activity"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0362",
+  "query": "save vikram's details in zoho so sales can follow up",
+  "gold": [
+   "zoho_crm/create_contact"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0363",
+  "query": "search Zoho CRM contacts at initech",
+  "gold": [
+   "zoho_crm/search_contacts"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0364",
+  "query": "note in Zoho CRM that demo went well",
+  "gold": [
+   "zoho_crm/log_activity"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0365",
+  "query": "create a person in Pipedrive for asha at globex",
+  "gold": [
+   "pipedrive/create_contact"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0366",
+  "query": "do we know anyone at wayne enterprises? check pipedrive",
+  "gold": [
+   "pipedrive/search_contacts"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0367",
+  "query": "record that I met the cto today in the CRM",
+  "gold": [
+   "salesforce/log_activity",
+   "hubspot/log_activity",
+   "zoho_crm/log_activity",
+   "pipedrive/log_activity"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0368",
+  "query": "list candidates in the onsite stage on greenhouse",
+  "gold": [
+   "greenhouse/list_candidates"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0369",
+  "query": "book a panel for the frontend candidate in greenhouse",
+  "gold": [
+   "greenhouse/schedule_interview"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0370",
+  "query": "I'm going home for diwali, put it in greenhouse",
+  "gold": [
+   "greenhouse/request_time_off"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0371",
+  "query": "who's applied for the backend role in the HR system?",
+  "gold": [
+   "greenhouse/list_candidates",
+   "lever/list_candidates",
+   "workday/list_candidates"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0372",
+  "query": "set up time for the hiring manager to meet the shortlisted person in Lever",
+  "gold": [
+   "lever/schedule_interview"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0373",
+  "query": "request time off in lever from 20 to 24 december",
+  "gold": [
+   "lever/request_time_off"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0374",
+  "query": "how is the pipeline looking for the sre opening on workday?",
+  "gold": [
+   "workday/list_candidates"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0375",
+  "query": "schedule an interview on workday for kiran with two engineers",
+  "gold": [
+   "workday/schedule_interview"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0376",
+  "query": "apply for leave next friday on Workday",
+  "gold": [
+   "workday/request_time_off"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0377",
+  "query": "create a post on social media announcing our launch",
+  "gold": [
+   "x_twitter/create_post",
+   "linkedin/create_post",
+   "reddit/create_post",
+   "youtube/create_post"
+  ],
+  "style": "precise-unnamed"
+ },
+ {
+  "id": "q0378",
+  "query": "what are people on X saying about our app?",
+  "gold": [
+   "x_twitter/search_posts"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0379",
+  "query": "any feedback under the x post from yesterday?",
+  "gold": [
+   "x_twitter/list_comments"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0380",
+  "query": "put up a post on LinkedIn about the meetup",
+  "gold": [
+   "linkedin/create_post"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0381",
+  "query": "is there chatter on linkedin about the new iphone?",
+  "gold": [
+   "linkedin/search_posts"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0382",
+  "query": "list comments on my latest LinkedIn post",
+  "gold": [
+   "linkedin/list_comments"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0383",
+  "query": "tell my followers on Reddit that I'm hiring",
+  "gold": [
+   "reddit/create_post"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0384",
+  "query": "search reddit posts about spring ai",
+  "gold": [
+   "reddit/search_posts"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0385",
+  "query": "what did people reply on social media to my article?",
+  "gold": [
+   "x_twitter/list_comments",
+   "linkedin/list_comments",
+   "reddit/list_comments",
+   "youtube/list_comments"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0386",
+  "query": "create a video on YouTube announcing our launch",
+  "gold": [
+   "youtube/create_post"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0387",
+  "query": "what are people on social media saying about our app?",
+  "gold": [
+   "x_twitter/search_posts",
+   "linkedin/search_posts",
+   "reddit/search_posts",
+   "youtube/search_posts"
+  ],
+  "style": "casual-unnamed"
+ },
+ {
+  "id": "q0388",
+  "query": "any feedback under the yt video from yesterday?",
+  "gold": [
+   "youtube/list_comments"
+  ],
+  "style": "indirect"
+ },
+ {
+  "id": "q0389",
+  "query": "translate this paragraph to german with deepl",
+  "gold": [
+   "deepl/translate_text"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0390",
+  "query": "which language is this tweet in? deepl",
+  "gold": [
+   "deepl/detect_language"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0391",
+  "query": "what's 'see you tomorrow' in kannada? use Google Translate",
+  "gold": [
+   "google_translate/translate_text"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0392",
+  "query": "I can't tell what script this is, ask a translator",
+  "gold": [
+   "deepl/detect_language",
+   "google_translate/detect_language"
+  ],
+  "style": "indirect-unnamed"
+ },
+ {
+  "id": "q0393",
+  "query": "read the file ~/notes/todo.md on the local disk",
+  "gold": [
+   "filesystem/read_file"
+  ],
+  "style": "precise"
+ },
+ {
+  "id": "q0394",
+  "query": "save these notes into a file on my laptop",
+  "gold": [
+   "filesystem/write_file"
+  ],
+  "style": "casual"
+ },
+ {
+  "id": "q0395",
+  "query": "find every spreadsheet I have on the local disk",
+  "gold": [
+   "filesystem/search_files"
+  ],
+  "style": "indirect"
+ }
+]

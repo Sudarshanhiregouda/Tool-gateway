@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: toolgate
+  datasource:
+    url: ${TOOLGATE_DB_URL:jdbc:postgresql://localhost:5432/toolgate}
+    username: ${TOOLGATE_DB_USER:toolgate}
+    password: ${TOOLGATE_DB_PASSWORD:toolgate}
+  flyway:
+    enabled: true
+  threads:
+    virtual:
+      enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

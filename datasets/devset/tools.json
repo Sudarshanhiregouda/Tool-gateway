@@ -1,0 +1,7589 @@
+{
+ "name": "toolgate-devset-v1",
+ "servers": [
+  {
+   "server": "github",
+   "tools": [
+    {
+     "name": "create_issue",
+     "description": "Create a new issue in a GitHub project with a title, description and optional labels.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "list_issues",
+     "description": "List issues in a GitHub project, filtered by state, assignee or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "state": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_issue",
+     "description": "Get the full details of a single GitHub issue by its key or number.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "update_issue",
+     "description": "Update fields of an existing GitHub issue such as title, description or priority.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "priority": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "close_issue",
+     "description": "Close or resolve a GitHub issue with an optional resolution note.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "resolution": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "comment_on_issue",
+     "description": "Add a comment to a GitHub issue.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "comment": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "assign_issue",
+     "description": "Assign a GitHub issue to a user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "search_issues",
+     "description": "Full-text search across issues in GitHub.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "project": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "add_label",
+     "description": "Add one or more labels to a GitHub issue.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "gitlab",
+   "tools": [
+    {
+     "name": "create_issue",
+     "description": "Create a new issue in a GitLab project with a title, description and optional labels.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "list_issues",
+     "description": "List issues in a GitLab project, filtered by state, assignee or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "state": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_issue",
+     "description": "Get the full details of a single GitLab issue by its key or number.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "update_issue",
+     "description": "Update fields of an existing GitLab issue such as title, description or priority.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "priority": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "close_issue",
+     "description": "Close or resolve a GitLab issue with an optional resolution note.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "resolution": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "comment_on_issue",
+     "description": "Add a comment to a GitLab issue.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "comment": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "assign_issue",
+     "description": "Assign a GitLab issue to a user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "search_issues",
+     "description": "Full-text search across issues in GitLab.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "project": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "add_label",
+     "description": "Add one or more labels to a GitLab issue.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "jira",
+   "tools": [
+    {
+     "name": "create_issue",
+     "description": "Create a new ticket in a Jira project with a title, description and optional labels.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "list_issues",
+     "description": "List tickets in a Jira project, filtered by state, assignee or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "state": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_issue",
+     "description": "Get the full details of a single Jira ticket by its key or number.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "update_issue",
+     "description": "Update fields of an existing Jira ticket such as title, description or priority.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "priority": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "close_issue",
+     "description": "Close or resolve a Jira ticket with an optional resolution note.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "resolution": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "comment_on_issue",
+     "description": "Add a comment to a Jira ticket.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "comment": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "assign_issue",
+     "description": "Assign a Jira ticket to a user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "search_issues",
+     "description": "Full-text search across tickets in Jira.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "project": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "add_label",
+     "description": "Add one or more labels to a Jira ticket.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "linear",
+   "tools": [
+    {
+     "name": "create_issue",
+     "description": "Create a new issue in a Linear project with a title, description and optional labels.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "list_issues",
+     "description": "List issues in a Linear project, filtered by state, assignee or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "state": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_issue",
+     "description": "Get the full details of a single Linear issue by its key or number.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "update_issue",
+     "description": "Update fields of an existing Linear issue such as title, description or priority.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "priority": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "close_issue",
+     "description": "Close or resolve a Linear issue with an optional resolution note.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "resolution": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "comment_on_issue",
+     "description": "Add a comment to a Linear issue.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "comment": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "assign_issue",
+     "description": "Assign a Linear issue to a user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "search_issues",
+     "description": "Full-text search across issues in Linear.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "project": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "add_label",
+     "description": "Add one or more labels to a Linear issue.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "asana",
+   "tools": [
+    {
+     "name": "create_issue",
+     "description": "Create a new task in a Asana project with a title, description and optional labels.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "list_issues",
+     "description": "List tasks in a Asana project, filtered by state, assignee or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "state": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_issue",
+     "description": "Get the full details of a single Asana task by its key or number.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "update_issue",
+     "description": "Update fields of an existing Asana task such as title, description or priority.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "priority": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "close_issue",
+     "description": "Close or resolve a Asana task with an optional resolution note.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "resolution": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "comment_on_issue",
+     "description": "Add a comment to a Asana task.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "comment": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "assign_issue",
+     "description": "Assign a Asana task to a user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "search_issues",
+     "description": "Full-text search across tasks in Asana.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "project": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "add_label",
+     "description": "Add one or more labels to a Asana task.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "trello",
+   "tools": [
+    {
+     "name": "create_issue",
+     "description": "Create a new card in a Trello project with a title, description and optional labels.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "list_issues",
+     "description": "List cards in a Trello project, filtered by state, assignee or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "state": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_issue",
+     "description": "Get the full details of a single Trello card by its key or number.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "update_issue",
+     "description": "Update fields of an existing Trello card such as title, description or priority.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "priority": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "close_issue",
+     "description": "Close or resolve a Trello card with an optional resolution note.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "resolution": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "comment_on_issue",
+     "description": "Add a comment to a Trello card.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "comment": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "assign_issue",
+     "description": "Assign a Trello card to a user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "search_issues",
+     "description": "Full-text search across cards in Trello.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "project": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "add_label",
+     "description": "Add one or more labels to a Trello card.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "clickup",
+   "tools": [
+    {
+     "name": "create_issue",
+     "description": "Create a new task in a ClickUp project with a title, description and optional labels.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "list_issues",
+     "description": "List tasks in a ClickUp project, filtered by state, assignee or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "state": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_issue",
+     "description": "Get the full details of a single ClickUp task by its key or number.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "update_issue",
+     "description": "Update fields of an existing ClickUp task such as title, description or priority.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "priority": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "close_issue",
+     "description": "Close or resolve a ClickUp task with an optional resolution note.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "resolution": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "comment_on_issue",
+     "description": "Add a comment to a ClickUp task.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "comment": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "assign_issue",
+     "description": "Assign a ClickUp task to a user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "search_issues",
+     "description": "Full-text search across tasks in ClickUp.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "project": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "add_label",
+     "description": "Add one or more labels to a ClickUp task.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "youtrack",
+   "tools": [
+    {
+     "name": "create_issue",
+     "description": "Create a new issue in a YouTrack project with a title, description and optional labels.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "list_issues",
+     "description": "List issues in a YouTrack project, filtered by state, assignee or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "state": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_issue",
+     "description": "Get the full details of a single YouTrack issue by its key or number.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "update_issue",
+     "description": "Update fields of an existing YouTrack issue such as title, description or priority.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "priority": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "close_issue",
+     "description": "Close or resolve a YouTrack issue with an optional resolution note.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "resolution": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "comment_on_issue",
+     "description": "Add a comment to a YouTrack issue.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "comment": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "assign_issue",
+     "description": "Assign a YouTrack issue to a user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "assignee": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    },
+    {
+     "name": "search_issues",
+     "description": "Full-text search across issues in YouTrack.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "project": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "add_label",
+     "description": "Add one or more labels to a YouTrack issue.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "key": {
+        "type": "string"
+       },
+       "labels": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "key"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "slack",
+   "tools": [
+    {
+     "name": "send_message",
+     "description": "Send a message to a Slack channel or user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "list_channels",
+     "description": "List the channels the bot can see in a Slack workspace.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "workspace": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "workspace"
+      ]
+     }
+    },
+    {
+     "name": "create_channel",
+     "description": "Create a new Slack channel and optionally invite members.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "members": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "reply_in_thread",
+     "description": "Reply inside an existing message thread in Slack.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "thread_id": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "thread_id"
+      ]
+     }
+    },
+    {
+     "name": "upload_file",
+     "description": "Upload a file into a Slack channel.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "search_messages",
+     "description": "Search message history in Slack.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "set_status",
+     "description": "Set the user's status text and emoji in Slack.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "add_reaction",
+     "description": "Add an emoji reaction to a Slack message.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "teams",
+   "tools": [
+    {
+     "name": "send_message",
+     "description": "Send a message to a Microsoft Teams channel or user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "list_channels",
+     "description": "List the channels the bot can see in a Microsoft Teams workspace.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "workspace": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "workspace"
+      ]
+     }
+    },
+    {
+     "name": "create_channel",
+     "description": "Create a new Microsoft Teams channel and optionally invite members.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "members": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "reply_in_thread",
+     "description": "Reply inside an existing message thread in Microsoft Teams.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "thread_id": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "thread_id"
+      ]
+     }
+    },
+    {
+     "name": "upload_file",
+     "description": "Upload a file into a Microsoft Teams channel.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "search_messages",
+     "description": "Search message history in Microsoft Teams.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "set_status",
+     "description": "Set the user's status text and emoji in Microsoft Teams.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "add_reaction",
+     "description": "Add an emoji reaction to a Microsoft Teams message.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "discord",
+   "tools": [
+    {
+     "name": "send_message",
+     "description": "Send a message to a Discord channel or user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "list_channels",
+     "description": "List the channels the bot can see in a Discord workspace.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "workspace": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "workspace"
+      ]
+     }
+    },
+    {
+     "name": "create_channel",
+     "description": "Create a new Discord channel and optionally invite members.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "members": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "reply_in_thread",
+     "description": "Reply inside an existing message thread in Discord.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "thread_id": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "thread_id"
+      ]
+     }
+    },
+    {
+     "name": "upload_file",
+     "description": "Upload a file into a Discord channel.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "search_messages",
+     "description": "Search message history in Discord.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "set_status",
+     "description": "Set the user's status text and emoji in Discord.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "add_reaction",
+     "description": "Add an emoji reaction to a Discord message.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "mattermost",
+   "tools": [
+    {
+     "name": "send_message",
+     "description": "Send a message to a Mattermost channel or user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "list_channels",
+     "description": "List the channels the bot can see in a Mattermost workspace.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "workspace": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "workspace"
+      ]
+     }
+    },
+    {
+     "name": "create_channel",
+     "description": "Create a new Mattermost channel and optionally invite members.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "members": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "reply_in_thread",
+     "description": "Reply inside an existing message thread in Mattermost.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "thread_id": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "thread_id"
+      ]
+     }
+    },
+    {
+     "name": "upload_file",
+     "description": "Upload a file into a Mattermost channel.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "search_messages",
+     "description": "Search message history in Mattermost.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "set_status",
+     "description": "Set the user's status text and emoji in Mattermost.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "add_reaction",
+     "description": "Add an emoji reaction to a Mattermost message.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "telegram",
+   "tools": [
+    {
+     "name": "send_message",
+     "description": "Send a message to a Telegram chat or user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "list_channels",
+     "description": "List the chats the bot can see in a Telegram workspace.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "workspace": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "workspace"
+      ]
+     }
+    },
+    {
+     "name": "create_channel",
+     "description": "Create a new Telegram chat and optionally invite members.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "members": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "reply_in_thread",
+     "description": "Reply inside an existing message thread in Telegram.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "thread_id": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "thread_id"
+      ]
+     }
+    },
+    {
+     "name": "upload_file",
+     "description": "Upload a file into a Telegram chat.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "search_messages",
+     "description": "Search message history in Telegram.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "set_status",
+     "description": "Set the user's status text and emoji in Telegram.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "add_reaction",
+     "description": "Add an emoji reaction to a Telegram message.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "zulip",
+   "tools": [
+    {
+     "name": "send_message",
+     "description": "Send a message to a Zulip stream or user.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "list_channels",
+     "description": "List the streams the bot can see in a Zulip workspace.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "workspace": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "workspace"
+      ]
+     }
+    },
+    {
+     "name": "create_channel",
+     "description": "Create a new Zulip stream and optionally invite members.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "members": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "reply_in_thread",
+     "description": "Reply inside an existing message thread in Zulip.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "thread_id": {
+        "type": "string"
+       },
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "thread_id"
+      ]
+     }
+    },
+    {
+     "name": "upload_file",
+     "description": "Upload a file into a Zulip stream.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "target": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "target"
+      ]
+     }
+    },
+    {
+     "name": "search_messages",
+     "description": "Search message history in Zulip.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "set_status",
+     "description": "Set the user's status text and emoji in Zulip.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "add_reaction",
+     "description": "Add an emoji reaction to a Zulip message.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "gmail",
+   "tools": [
+    {
+     "name": "send_email",
+     "description": "Send an email from the user's Gmail account.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "subject": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "cc": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to"
+      ]
+     }
+    },
+    {
+     "name": "search_email",
+     "description": "Search the Gmail mailbox with a query.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "max_results": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "read_email",
+     "description": "Read the full content of one Gmail message by id.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    },
+    {
+     "name": "create_draft",
+     "description": "Create a draft email in Gmail without sending it.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "subject": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to"
+      ]
+     }
+    },
+    {
+     "name": "move_to_folder",
+     "description": "Move a Gmail message to a folder or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "folder": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    },
+    {
+     "name": "mark_read",
+     "description": "Mark one or more Gmail messages as read.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_ids": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_ids"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "outlook_mail",
+   "tools": [
+    {
+     "name": "send_email",
+     "description": "Send an email from the user's Outlook account.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "subject": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "cc": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to"
+      ]
+     }
+    },
+    {
+     "name": "search_email",
+     "description": "Search the Outlook mailbox with a query.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "max_results": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "read_email",
+     "description": "Read the full content of one Outlook message by id.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    },
+    {
+     "name": "create_draft",
+     "description": "Create a draft email in Outlook without sending it.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "subject": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to"
+      ]
+     }
+    },
+    {
+     "name": "move_to_folder",
+     "description": "Move a Outlook message to a folder or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "folder": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    },
+    {
+     "name": "mark_read",
+     "description": "Mark one or more Outlook messages as read.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_ids": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_ids"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "fastmail",
+   "tools": [
+    {
+     "name": "send_email",
+     "description": "Send an email from the user's Fastmail account.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "subject": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "cc": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to"
+      ]
+     }
+    },
+    {
+     "name": "search_email",
+     "description": "Search the Fastmail mailbox with a query.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "max_results": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "read_email",
+     "description": "Read the full content of one Fastmail message by id.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    },
+    {
+     "name": "create_draft",
+     "description": "Create a draft email in Fastmail without sending it.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "subject": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to"
+      ]
+     }
+    },
+    {
+     "name": "move_to_folder",
+     "description": "Move a Fastmail message to a folder or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "folder": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    },
+    {
+     "name": "mark_read",
+     "description": "Mark one or more Fastmail messages as read.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_ids": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_ids"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "protonmail",
+   "tools": [
+    {
+     "name": "send_email",
+     "description": "Send an email from the user's Proton Mail account.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "subject": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       },
+       "cc": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to"
+      ]
+     }
+    },
+    {
+     "name": "search_email",
+     "description": "Search the Proton Mail mailbox with a query.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "max_results": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "read_email",
+     "description": "Read the full content of one Proton Mail message by id.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    },
+    {
+     "name": "create_draft",
+     "description": "Create a draft email in Proton Mail without sending it.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "to": {
+        "type": "string"
+       },
+       "subject": {
+        "type": "string"
+       },
+       "body": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "to"
+      ]
+     }
+    },
+    {
+     "name": "move_to_folder",
+     "description": "Move a Proton Mail message to a folder or label.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_id": {
+        "type": "string"
+       },
+       "folder": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_id"
+      ]
+     }
+    },
+    {
+     "name": "mark_read",
+     "description": "Mark one or more Proton Mail messages as read.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "message_ids": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "message_ids"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "google_calendar",
+   "tools": [
+    {
+     "name": "create_event",
+     "description": "Create a Google Calendar event with title, time and attendees.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       },
+       "attendees": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "list_events",
+     "description": "List Google Calendar events in a time range.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "start"
+      ]
+     }
+    },
+    {
+     "name": "find_free_slot",
+     "description": "Find free time slots for one or more people in Google Calendar.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "attendees": {
+        "type": "string"
+       },
+       "duration_minutes": {
+        "type": "string"
+       },
+       "window": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "attendees"
+      ]
+     }
+    },
+    {
+     "name": "update_event",
+     "description": "Change the time, title or attendees of an existing Google Calendar event.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       },
+       "start": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_event",
+     "description": "Cancel a Google Calendar event and notify attendees.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       },
+       "message": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "outlook_calendar",
+   "tools": [
+    {
+     "name": "create_event",
+     "description": "Create a Outlook Calendar meeting with title, time and attendees.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       },
+       "attendees": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "list_events",
+     "description": "List Outlook Calendar meetings in a time range.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "start"
+      ]
+     }
+    },
+    {
+     "name": "find_free_slot",
+     "description": "Find free time slots for one or more people in Outlook Calendar.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "attendees": {
+        "type": "string"
+       },
+       "duration_minutes": {
+        "type": "string"
+       },
+       "window": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "attendees"
+      ]
+     }
+    },
+    {
+     "name": "update_event",
+     "description": "Change the time, title or attendees of an existing Outlook Calendar meeting.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       },
+       "start": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_event",
+     "description": "Cancel a Outlook Calendar meeting and notify attendees.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       },
+       "message": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "calendly",
+   "tools": [
+    {
+     "name": "create_event",
+     "description": "Create a Calendly booking with title, time and attendees.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       },
+       "attendees": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "list_events",
+     "description": "List Calendly bookings in a time range.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "start"
+      ]
+     }
+    },
+    {
+     "name": "find_free_slot",
+     "description": "Find free time slots for one or more people in Calendly.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "attendees": {
+        "type": "string"
+       },
+       "duration_minutes": {
+        "type": "string"
+       },
+       "window": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "attendees"
+      ]
+     }
+    },
+    {
+     "name": "update_event",
+     "description": "Change the time, title or attendees of an existing Calendly booking.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       },
+       "start": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_event",
+     "description": "Cancel a Calendly booking and notify attendees.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       },
+       "message": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "cal_com",
+   "tools": [
+    {
+     "name": "create_event",
+     "description": "Create a Cal.com booking with title, time and attendees.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       },
+       "attendees": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "list_events",
+     "description": "List Cal.com bookings in a time range.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "start"
+      ]
+     }
+    },
+    {
+     "name": "find_free_slot",
+     "description": "Find free time slots for one or more people in Cal.com.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "attendees": {
+        "type": "string"
+       },
+       "duration_minutes": {
+        "type": "string"
+       },
+       "window": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "attendees"
+      ]
+     }
+    },
+    {
+     "name": "update_event",
+     "description": "Change the time, title or attendees of an existing Cal.com booking.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       },
+       "start": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_event",
+     "description": "Cancel a Cal.com booking and notify attendees.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       },
+       "message": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "s3",
+   "tools": [
+    {
+     "name": "upload_file",
+     "description": "Upload a local file to Amazon S3.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "source_path": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_path"
+      ]
+     }
+    },
+    {
+     "name": "download_file",
+     "description": "Download a object from Amazon S3 to a local path.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "remote_path": {
+        "type": "string"
+       },
+       "local_path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "remote_path"
+      ]
+     }
+    },
+    {
+     "name": "list_files",
+     "description": "List objects under a path or folder in Amazon S3.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "delete_file",
+     "description": "Permanently delete a object from Amazon S3.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "share_file",
+     "description": "Create a share link or grant access to a Amazon S3 object.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "create_folder",
+     "description": "Create a folder or prefix in Amazon S3.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "gcs",
+   "tools": [
+    {
+     "name": "upload_file",
+     "description": "Upload a local file to Google Cloud Storage.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "source_path": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_path"
+      ]
+     }
+    },
+    {
+     "name": "download_file",
+     "description": "Download a object from Google Cloud Storage to a local path.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "remote_path": {
+        "type": "string"
+       },
+       "local_path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "remote_path"
+      ]
+     }
+    },
+    {
+     "name": "list_files",
+     "description": "List objects under a path or folder in Google Cloud Storage.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "delete_file",
+     "description": "Permanently delete a object from Google Cloud Storage.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "share_file",
+     "description": "Create a share link or grant access to a Google Cloud Storage object.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "create_folder",
+     "description": "Create a folder or prefix in Google Cloud Storage.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "azure_blob",
+   "tools": [
+    {
+     "name": "upload_file",
+     "description": "Upload a local file to Azure Blob Storage.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "source_path": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_path"
+      ]
+     }
+    },
+    {
+     "name": "download_file",
+     "description": "Download a blob from Azure Blob Storage to a local path.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "remote_path": {
+        "type": "string"
+       },
+       "local_path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "remote_path"
+      ]
+     }
+    },
+    {
+     "name": "list_files",
+     "description": "List blobs under a path or folder in Azure Blob Storage.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "delete_file",
+     "description": "Permanently delete a blob from Azure Blob Storage.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "share_file",
+     "description": "Create a share link or grant access to a Azure Blob Storage blob.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "create_folder",
+     "description": "Create a folder or prefix in Azure Blob Storage.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "dropbox",
+   "tools": [
+    {
+     "name": "upload_file",
+     "description": "Upload a local file to Dropbox.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "source_path": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_path"
+      ]
+     }
+    },
+    {
+     "name": "download_file",
+     "description": "Download a file from Dropbox to a local path.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "remote_path": {
+        "type": "string"
+       },
+       "local_path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "remote_path"
+      ]
+     }
+    },
+    {
+     "name": "list_files",
+     "description": "List files under a path or folder in Dropbox.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "delete_file",
+     "description": "Permanently delete a file from Dropbox.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "share_file",
+     "description": "Create a share link or grant access to a Dropbox file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "create_folder",
+     "description": "Create a folder or prefix in Dropbox.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "google_drive",
+   "tools": [
+    {
+     "name": "upload_file",
+     "description": "Upload a local file to Google Drive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "source_path": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_path"
+      ]
+     }
+    },
+    {
+     "name": "download_file",
+     "description": "Download a file from Google Drive to a local path.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "remote_path": {
+        "type": "string"
+       },
+       "local_path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "remote_path"
+      ]
+     }
+    },
+    {
+     "name": "list_files",
+     "description": "List files under a path or folder in Google Drive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "delete_file",
+     "description": "Permanently delete a file from Google Drive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "share_file",
+     "description": "Create a share link or grant access to a Google Drive file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "create_folder",
+     "description": "Create a folder or prefix in Google Drive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "onedrive",
+   "tools": [
+    {
+     "name": "upload_file",
+     "description": "Upload a local file to OneDrive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "source_path": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_path"
+      ]
+     }
+    },
+    {
+     "name": "download_file",
+     "description": "Download a file from OneDrive to a local path.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "remote_path": {
+        "type": "string"
+       },
+       "local_path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "remote_path"
+      ]
+     }
+    },
+    {
+     "name": "list_files",
+     "description": "List files under a path or folder in OneDrive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "delete_file",
+     "description": "Permanently delete a file from OneDrive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "share_file",
+     "description": "Create a share link or grant access to a OneDrive file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "create_folder",
+     "description": "Create a folder or prefix in OneDrive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "box",
+   "tools": [
+    {
+     "name": "upload_file",
+     "description": "Upload a local file to Box.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "source_path": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "source_path"
+      ]
+     }
+    },
+    {
+     "name": "download_file",
+     "description": "Download a file from Box to a local path.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "remote_path": {
+        "type": "string"
+       },
+       "local_path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "remote_path"
+      ]
+     }
+    },
+    {
+     "name": "list_files",
+     "description": "List files under a path or folder in Box.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "delete_file",
+     "description": "Permanently delete a file from Box.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "share_file",
+     "description": "Create a share link or grant access to a Box file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "role": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "create_folder",
+     "description": "Create a folder or prefix in Box.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "postgres",
+   "tools": [
+    {
+     "name": "run_query",
+     "description": "Run a read-only query against PostgreSQL and return rows.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_tables",
+     "description": "List tables in a PostgreSQL database.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "database": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "database"
+      ]
+     }
+    },
+    {
+     "name": "describe_table",
+     "description": "Show the columns, types and indexes of a PostgreSQL table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "insert_rows",
+     "description": "Insert rows into a PostgreSQL table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "rows": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "export_csv",
+     "description": "Export a PostgreSQL query result to a CSV file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "mysql",
+   "tools": [
+    {
+     "name": "run_query",
+     "description": "Run a read-only query against MySQL and return rows.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_tables",
+     "description": "List tables in a MySQL database.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "database": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "database"
+      ]
+     }
+    },
+    {
+     "name": "describe_table",
+     "description": "Show the columns, types and indexes of a MySQL table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "insert_rows",
+     "description": "Insert rows into a MySQL table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "rows": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "export_csv",
+     "description": "Export a MySQL query result to a CSV file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "mongodb",
+   "tools": [
+    {
+     "name": "run_query",
+     "description": "Run a read-only query against MongoDB and return rows.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_tables",
+     "description": "List collections in a MongoDB database.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "database": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "database"
+      ]
+     }
+    },
+    {
+     "name": "describe_table",
+     "description": "Show the columns, types and indexes of a MongoDB collection.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "insert_rows",
+     "description": "Insert rows into a MongoDB collection.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "rows": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "export_csv",
+     "description": "Export a MongoDB query result to a CSV file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "bigquery",
+   "tools": [
+    {
+     "name": "run_query",
+     "description": "Run a read-only query against BigQuery and return rows.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_tables",
+     "description": "List tables in a BigQuery database.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "database": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "database"
+      ]
+     }
+    },
+    {
+     "name": "describe_table",
+     "description": "Show the columns, types and indexes of a BigQuery table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "insert_rows",
+     "description": "Insert rows into a BigQuery table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "rows": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "export_csv",
+     "description": "Export a BigQuery query result to a CSV file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "snowflake",
+   "tools": [
+    {
+     "name": "run_query",
+     "description": "Run a read-only query against Snowflake and return rows.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_tables",
+     "description": "List tables in a Snowflake database.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "database": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "database"
+      ]
+     }
+    },
+    {
+     "name": "describe_table",
+     "description": "Show the columns, types and indexes of a Snowflake table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "insert_rows",
+     "description": "Insert rows into a Snowflake table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "rows": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "export_csv",
+     "description": "Export a Snowflake query result to a CSV file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "dynamodb",
+   "tools": [
+    {
+     "name": "run_query",
+     "description": "Run a read-only query against DynamoDB and return rows.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_tables",
+     "description": "List tables in a DynamoDB database.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "database": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "database"
+      ]
+     }
+    },
+    {
+     "name": "describe_table",
+     "description": "Show the columns, types and indexes of a DynamoDB table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "insert_rows",
+     "description": "Insert rows into a DynamoDB table.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "rows": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "export_csv",
+     "description": "Export a DynamoDB query result to a CSV file.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "datadog",
+   "tools": [
+    {
+     "name": "query_metrics",
+     "description": "Query a time series metric from Datadog.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from": {
+        "type": "string"
+       },
+       "to": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_alerts",
+     "description": "List currently firing monitors in Datadog.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "severity": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "severity"
+      ]
+     }
+    },
+    {
+     "name": "acknowledge_alert",
+     "description": "Acknowledge a Datadog monitor so on-call stops being paged.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "create_incident",
+     "description": "Open a new incident in Datadog with a severity and summary.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "severity": {
+        "type": "string"
+       },
+       "service": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "get_error_details",
+     "description": "Get stack trace and context for a Datadog error event.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "mute_alert",
+     "description": "Silence a Datadog monitor for a period of time.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "duration": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "grafana",
+   "tools": [
+    {
+     "name": "query_metrics",
+     "description": "Query a time series metric from Grafana.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from": {
+        "type": "string"
+       },
+       "to": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_alerts",
+     "description": "List currently firing alerts in Grafana.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "severity": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "severity"
+      ]
+     }
+    },
+    {
+     "name": "acknowledge_alert",
+     "description": "Acknowledge a Grafana alert so on-call stops being paged.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "create_incident",
+     "description": "Open a new incident in Grafana with a severity and summary.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "severity": {
+        "type": "string"
+       },
+       "service": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "get_error_details",
+     "description": "Get stack trace and context for a Grafana error event.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "mute_alert",
+     "description": "Silence a Grafana alert for a period of time.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "duration": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "pagerduty",
+   "tools": [
+    {
+     "name": "query_metrics",
+     "description": "Query a time series metric from PagerDuty.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from": {
+        "type": "string"
+       },
+       "to": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_alerts",
+     "description": "List currently firing incidents in PagerDuty.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "severity": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "severity"
+      ]
+     }
+    },
+    {
+     "name": "acknowledge_alert",
+     "description": "Acknowledge a PagerDuty incident so on-call stops being paged.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "create_incident",
+     "description": "Open a new incident in PagerDuty with a severity and summary.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "severity": {
+        "type": "string"
+       },
+       "service": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "get_error_details",
+     "description": "Get stack trace and context for a PagerDuty error event.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "mute_alert",
+     "description": "Silence a PagerDuty incident for a period of time.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "duration": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "sentry",
+   "tools": [
+    {
+     "name": "query_metrics",
+     "description": "Query a time series metric from Sentry.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from": {
+        "type": "string"
+       },
+       "to": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_alerts",
+     "description": "List currently firing issues in Sentry.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "severity": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "severity"
+      ]
+     }
+    },
+    {
+     "name": "acknowledge_alert",
+     "description": "Acknowledge a Sentry issue so on-call stops being paged.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "create_incident",
+     "description": "Open a new incident in Sentry with a severity and summary.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "severity": {
+        "type": "string"
+       },
+       "service": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "get_error_details",
+     "description": "Get stack trace and context for a Sentry error event.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "mute_alert",
+     "description": "Silence a Sentry issue for a period of time.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "duration": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "new_relic",
+   "tools": [
+    {
+     "name": "query_metrics",
+     "description": "Query a time series metric from New Relic.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from": {
+        "type": "string"
+       },
+       "to": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_alerts",
+     "description": "List currently firing alerts in New Relic.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "severity": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "severity"
+      ]
+     }
+    },
+    {
+     "name": "acknowledge_alert",
+     "description": "Acknowledge a New Relic alert so on-call stops being paged.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "create_incident",
+     "description": "Open a new incident in New Relic with a severity and summary.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "severity": {
+        "type": "string"
+       },
+       "service": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "get_error_details",
+     "description": "Get stack trace and context for a New Relic error event.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "mute_alert",
+     "description": "Silence a New Relic alert for a period of time.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "duration": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "prometheus",
+   "tools": [
+    {
+     "name": "query_metrics",
+     "description": "Query a time series metric from Prometheus.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "from": {
+        "type": "string"
+       },
+       "to": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_alerts",
+     "description": "List currently firing alerts in Prometheus.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "severity": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "severity"
+      ]
+     }
+    },
+    {
+     "name": "acknowledge_alert",
+     "description": "Acknowledge a Prometheus alert so on-call stops being paged.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "create_incident",
+     "description": "Open a new incident in Prometheus with a severity and summary.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "severity": {
+        "type": "string"
+       },
+       "service": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title"
+      ]
+     }
+    },
+    {
+     "name": "get_error_details",
+     "description": "Get stack trace and context for a Prometheus error event.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "event_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "event_id"
+      ]
+     }
+    },
+    {
+     "name": "mute_alert",
+     "description": "Silence a Prometheus alert for a period of time.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "duration": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "github_actions",
+   "tools": [
+    {
+     "name": "trigger_build",
+     "description": "Start a new GitHub Actions workflow run for a branch.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "branch": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_build_status",
+     "description": "Get the status of a GitHub Actions workflow run.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "get_build_logs",
+     "description": "Fetch logs of a GitHub Actions workflow run.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       },
+       "step": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_build",
+     "description": "Cancel a running GitHub Actions workflow run.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "deploy_app",
+     "description": "Deploy an application version to an environment using GitHub Actions.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "app": {
+        "type": "string"
+       },
+       "environment": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "app"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "jenkins",
+   "tools": [
+    {
+     "name": "trigger_build",
+     "description": "Start a new Jenkins build for a branch.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "branch": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_build_status",
+     "description": "Get the status of a Jenkins build.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "get_build_logs",
+     "description": "Fetch logs of a Jenkins build.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       },
+       "step": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_build",
+     "description": "Cancel a running Jenkins build.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "deploy_app",
+     "description": "Deploy an application version to an environment using Jenkins.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "app": {
+        "type": "string"
+       },
+       "environment": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "app"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "gitlab_ci",
+   "tools": [
+    {
+     "name": "trigger_build",
+     "description": "Start a new GitLab CI pipeline for a branch.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "branch": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_build_status",
+     "description": "Get the status of a GitLab CI pipeline.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "get_build_logs",
+     "description": "Fetch logs of a GitLab CI pipeline.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       },
+       "step": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_build",
+     "description": "Cancel a running GitLab CI pipeline.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "deploy_app",
+     "description": "Deploy an application version to an environment using GitLab CI.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "app": {
+        "type": "string"
+       },
+       "environment": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "app"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "circleci",
+   "tools": [
+    {
+     "name": "trigger_build",
+     "description": "Start a new CircleCI pipeline for a branch.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "branch": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_build_status",
+     "description": "Get the status of a CircleCI pipeline.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "get_build_logs",
+     "description": "Fetch logs of a CircleCI pipeline.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       },
+       "step": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_build",
+     "description": "Cancel a running CircleCI pipeline.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "deploy_app",
+     "description": "Deploy an application version to an environment using CircleCI.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "app": {
+        "type": "string"
+       },
+       "environment": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "app"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "argocd",
+   "tools": [
+    {
+     "name": "trigger_build",
+     "description": "Start a new Argo CD sync for a branch.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "project": {
+        "type": "string"
+       },
+       "branch": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "project"
+      ]
+     }
+    },
+    {
+     "name": "get_build_status",
+     "description": "Get the status of a Argo CD sync.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "get_build_logs",
+     "description": "Fetch logs of a Argo CD sync.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       },
+       "step": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "cancel_build",
+     "description": "Cancel a running Argo CD sync.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "run_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "run_id"
+      ]
+     }
+    },
+    {
+     "name": "deploy_app",
+     "description": "Deploy an application version to an environment using Argo CD.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "app": {
+        "type": "string"
+       },
+       "environment": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "app"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "aws_ec2",
+   "tools": [
+    {
+     "name": "list_resources",
+     "description": "List instances in AWS EC2 with their state.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "region": {
+        "type": "string"
+       },
+       "filter": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "region"
+      ]
+     }
+    },
+    {
+     "name": "start_resource",
+     "description": "Start a stopped AWS EC2 instance.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "stop_resource",
+     "description": "Stop a running AWS EC2 instance.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "get_resource_logs",
+     "description": "Read recent logs from a AWS EC2 instance.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "lines": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "scale_resource",
+     "description": "Change the size or replica count of a AWS EC2 instance.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "size": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "gcp_compute",
+   "tools": [
+    {
+     "name": "list_resources",
+     "description": "List VMs in Google Compute Engine with their state.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "region": {
+        "type": "string"
+       },
+       "filter": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "region"
+      ]
+     }
+    },
+    {
+     "name": "start_resource",
+     "description": "Start a stopped Google Compute Engine VM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "stop_resource",
+     "description": "Stop a running Google Compute Engine VM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "get_resource_logs",
+     "description": "Read recent logs from a Google Compute Engine VM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "lines": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "scale_resource",
+     "description": "Change the size or replica count of a Google Compute Engine VM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "size": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "azure_vm",
+   "tools": [
+    {
+     "name": "list_resources",
+     "description": "List VMs in Azure Virtual Machines with their state.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "region": {
+        "type": "string"
+       },
+       "filter": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "region"
+      ]
+     }
+    },
+    {
+     "name": "start_resource",
+     "description": "Start a stopped Azure Virtual Machines VM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "stop_resource",
+     "description": "Stop a running Azure Virtual Machines VM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "get_resource_logs",
+     "description": "Read recent logs from a Azure Virtual Machines VM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "lines": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "scale_resource",
+     "description": "Change the size or replica count of a Azure Virtual Machines VM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "size": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "kubernetes",
+   "tools": [
+    {
+     "name": "list_resources",
+     "description": "List deployments in Kubernetes with their state.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "region": {
+        "type": "string"
+       },
+       "filter": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "region"
+      ]
+     }
+    },
+    {
+     "name": "start_resource",
+     "description": "Start a stopped Kubernetes deployment.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "stop_resource",
+     "description": "Stop a running Kubernetes deployment.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "get_resource_logs",
+     "description": "Read recent logs from a Kubernetes deployment.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "lines": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    },
+    {
+     "name": "scale_resource",
+     "description": "Change the size or replica count of a Kubernetes deployment.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "size": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "notion",
+   "tools": [
+    {
+     "name": "create_page",
+     "description": "Create a new Notion page with a title and content.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "parent": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "parent"
+      ]
+     }
+    },
+    {
+     "name": "search_pages",
+     "description": "Search Notion pages by keyword.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "get_page",
+     "description": "Get the content of a Notion page.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "page_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "page_id"
+      ]
+     }
+    },
+    {
+     "name": "update_page",
+     "description": "Append to or edit an existing Notion page.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "page_id": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "page_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "confluence",
+   "tools": [
+    {
+     "name": "create_page",
+     "description": "Create a new Confluence page with a title and content.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "parent": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "parent"
+      ]
+     }
+    },
+    {
+     "name": "search_pages",
+     "description": "Search Confluence pages by keyword.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "get_page",
+     "description": "Get the content of a Confluence page.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "page_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "page_id"
+      ]
+     }
+    },
+    {
+     "name": "update_page",
+     "description": "Append to or edit an existing Confluence page.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "page_id": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "page_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "google_docs",
+   "tools": [
+    {
+     "name": "create_page",
+     "description": "Create a new Google Docs document with a title and content.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "parent": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "parent"
+      ]
+     }
+    },
+    {
+     "name": "search_pages",
+     "description": "Search Google Docs documents by keyword.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "get_page",
+     "description": "Get the content of a Google Docs document.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "page_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "page_id"
+      ]
+     }
+    },
+    {
+     "name": "update_page",
+     "description": "Append to or edit an existing Google Docs document.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "page_id": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "page_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "coda",
+   "tools": [
+    {
+     "name": "create_page",
+     "description": "Create a new Coda doc with a title and content.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "parent": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "parent"
+      ]
+     }
+    },
+    {
+     "name": "search_pages",
+     "description": "Search Coda docs by keyword.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "get_page",
+     "description": "Get the content of a Coda doc.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "page_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "page_id"
+      ]
+     }
+    },
+    {
+     "name": "update_page",
+     "description": "Append to or edit an existing Coda doc.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "page_id": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "page_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "brave_search",
+   "tools": [
+    {
+     "name": "web_search",
+     "description": "Search the web with Brave Search and return top results.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "count": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "news_search",
+     "description": "Search recent news articles with Brave Search.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "freshness": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "image_search",
+     "description": "Search for images with Brave Search.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "google_search",
+   "tools": [
+    {
+     "name": "web_search",
+     "description": "Search the web with Google Search and return top results.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "count": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "news_search",
+     "description": "Search recent news articles with Google Search.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "freshness": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "image_search",
+     "description": "Search for images with Google Search.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "bing_search",
+   "tools": [
+    {
+     "name": "web_search",
+     "description": "Search the web with Bing and return top results.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "count": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "news_search",
+     "description": "Search recent news articles with Bing.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "freshness": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "image_search",
+     "description": "Search for images with Bing.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "tavily",
+   "tools": [
+    {
+     "name": "web_search",
+     "description": "Search the web with Tavily and return top results.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "count": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "news_search",
+     "description": "Search recent news articles with Tavily.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "freshness": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "image_search",
+     "description": "Search for images with Tavily.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "google_maps",
+   "tools": [
+    {
+     "name": "geocode_address",
+     "description": "Convert an address to latitude and longitude with Google Maps.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "address": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "address"
+      ]
+     }
+    },
+    {
+     "name": "get_directions",
+     "description": "Get driving, walking or transit directions with Google Maps.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "origin": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       },
+       "mode": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "origin"
+      ]
+     }
+    },
+    {
+     "name": "find_nearby_places",
+     "description": "Find places of a type near a location with Google Maps.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "location": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       },
+       "radius": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "location"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "mapbox",
+   "tools": [
+    {
+     "name": "geocode_address",
+     "description": "Convert an address to latitude and longitude with Mapbox.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "address": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "address"
+      ]
+     }
+    },
+    {
+     "name": "get_directions",
+     "description": "Get driving, walking or transit directions with Mapbox.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "origin": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       },
+       "mode": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "origin"
+      ]
+     }
+    },
+    {
+     "name": "find_nearby_places",
+     "description": "Find places of a type near a location with Mapbox.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "location": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       },
+       "radius": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "location"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "here_maps",
+   "tools": [
+    {
+     "name": "geocode_address",
+     "description": "Convert an address to latitude and longitude with HERE.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "address": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "address"
+      ]
+     }
+    },
+    {
+     "name": "get_directions",
+     "description": "Get driving, walking or transit directions with HERE.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "origin": {
+        "type": "string"
+       },
+       "destination": {
+        "type": "string"
+       },
+       "mode": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "origin"
+      ]
+     }
+    },
+    {
+     "name": "find_nearby_places",
+     "description": "Find places of a type near a location with HERE.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "location": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       },
+       "radius": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "location"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "openweather",
+   "tools": [
+    {
+     "name": "current_weather",
+     "description": "Get current weather conditions for a city from OpenWeather.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "city": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "city"
+      ]
+     }
+    },
+    {
+     "name": "weather_forecast",
+     "description": "Get a multi-day forecast for a city from OpenWeather.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "city": {
+        "type": "string"
+       },
+       "days": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "city"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "weatherapi",
+   "tools": [
+    {
+     "name": "current_weather",
+     "description": "Get current weather conditions for a city from WeatherAPI.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "city": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "city"
+      ]
+     }
+    },
+    {
+     "name": "weather_forecast",
+     "description": "Get a multi-day forecast for a city from WeatherAPI.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "city": {
+        "type": "string"
+       },
+       "days": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "city"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "accuweather",
+   "tools": [
+    {
+     "name": "current_weather",
+     "description": "Get current weather conditions for a city from AccuWeather.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "city": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "city"
+      ]
+     }
+    },
+    {
+     "name": "weather_forecast",
+     "description": "Get a multi-day forecast for a city from AccuWeather.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "city": {
+        "type": "string"
+       },
+       "days": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "city"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "salesforce",
+   "tools": [
+    {
+     "name": "create_contact",
+     "description": "Create a contact in Salesforce with name, email and company.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "company": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "search_contacts",
+     "description": "Search contacts in Salesforce.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "log_activity",
+     "description": "Log a call, meeting or note against a Salesforce record.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "record_id": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "record_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "hubspot",
+   "tools": [
+    {
+     "name": "create_contact",
+     "description": "Create a contact in HubSpot with name, email and company.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "company": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "search_contacts",
+     "description": "Search contacts in HubSpot.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "log_activity",
+     "description": "Log a call, meeting or note against a HubSpot record.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "record_id": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "record_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "zoho_crm",
+   "tools": [
+    {
+     "name": "create_contact",
+     "description": "Create a contact in Zoho CRM with name, email and company.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "company": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "search_contacts",
+     "description": "Search contacts in Zoho CRM.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "log_activity",
+     "description": "Log a call, meeting or note against a Zoho CRM record.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "record_id": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "record_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "pipedrive",
+   "tools": [
+    {
+     "name": "create_contact",
+     "description": "Create a person in Pipedrive with name, email and company.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "email": {
+        "type": "string"
+       },
+       "company": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "name"
+      ]
+     }
+    },
+    {
+     "name": "search_contacts",
+     "description": "Search people in Pipedrive.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "log_activity",
+     "description": "Log a call, meeting or note against a Pipedrive record.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "record_id": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "record_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "greenhouse",
+   "tools": [
+    {
+     "name": "list_candidates",
+     "description": "List candidates for a job in Greenhouse.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "job_id": {
+        "type": "string"
+       },
+       "stage": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "job_id"
+      ]
+     }
+    },
+    {
+     "name": "schedule_interview",
+     "description": "Schedule an interview for a Greenhouse candidate.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "candidate_id": {
+        "type": "string"
+       },
+       "interviewers": {
+        "type": "string"
+       },
+       "time": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "candidate_id"
+      ]
+     }
+    },
+    {
+     "name": "request_time_off",
+     "description": "Submit a time off request in Greenhouse.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "start"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "lever",
+   "tools": [
+    {
+     "name": "list_candidates",
+     "description": "List candidates for a job in Lever.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "job_id": {
+        "type": "string"
+       },
+       "stage": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "job_id"
+      ]
+     }
+    },
+    {
+     "name": "schedule_interview",
+     "description": "Schedule an interview for a Lever candidate.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "candidate_id": {
+        "type": "string"
+       },
+       "interviewers": {
+        "type": "string"
+       },
+       "time": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "candidate_id"
+      ]
+     }
+    },
+    {
+     "name": "request_time_off",
+     "description": "Submit a time off request in Lever.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "start"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "workday",
+   "tools": [
+    {
+     "name": "list_candidates",
+     "description": "List workers for a job in Workday.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "job_id": {
+        "type": "string"
+       },
+       "stage": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "job_id"
+      ]
+     }
+    },
+    {
+     "name": "schedule_interview",
+     "description": "Schedule an interview for a Workday worker.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "candidate_id": {
+        "type": "string"
+       },
+       "interviewers": {
+        "type": "string"
+       },
+       "time": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "candidate_id"
+      ]
+     }
+    },
+    {
+     "name": "request_time_off",
+     "description": "Submit a time off request in Workday.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "start": {
+        "type": "string"
+       },
+       "end": {
+        "type": "string"
+       },
+       "type": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "start"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "x_twitter",
+   "tools": [
+    {
+     "name": "create_post",
+     "description": "Publish a new post on X.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "media": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "search_posts",
+     "description": "Search public posts on X.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_comments",
+     "description": "List comments on a X post.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "post_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "post_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "linkedin",
+   "tools": [
+    {
+     "name": "create_post",
+     "description": "Publish a new post on LinkedIn.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "media": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "search_posts",
+     "description": "Search public posts on LinkedIn.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_comments",
+     "description": "List comments on a LinkedIn post.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "post_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "post_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "reddit",
+   "tools": [
+    {
+     "name": "create_post",
+     "description": "Publish a new post on Reddit.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "media": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "search_posts",
+     "description": "Search public posts on Reddit.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_comments",
+     "description": "List comments on a Reddit post.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "post_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "post_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "youtube",
+   "tools": [
+    {
+     "name": "create_post",
+     "description": "Publish a new video on YouTube.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "media": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "search_posts",
+     "description": "Search public videos on YouTube.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "query": {
+        "type": "string"
+       },
+       "limit": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "query"
+      ]
+     }
+    },
+    {
+     "name": "list_comments",
+     "description": "List comments on a YouTube video.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "post_id": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "post_id"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "deepl",
+   "tools": [
+    {
+     "name": "translate_text",
+     "description": "Translate text between languages with DeepL.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "target_lang": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "detect_language",
+     "description": "Detect the language of a piece of text with DeepL.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "google_translate",
+   "tools": [
+    {
+     "name": "translate_text",
+     "description": "Translate text between languages with Google Translate.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "target_lang": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    },
+    {
+     "name": "detect_language",
+     "description": "Detect the language of a piece of text with Google Translate.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "text": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "text"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "server": "filesystem",
+   "tools": [
+    {
+     "name": "read_file",
+     "description": "Read a text file from the local filesystem.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "write_file",
+     "description": "Write text to a file on the local filesystem.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path"
+      ]
+     }
+    },
+    {
+     "name": "search_files",
+     "description": "Find files by name pattern on the local filesystem.",
+     "inputSchema": {
+      "type": "object",
+      "properties": {
+       "root": {
+        "type": "string"
+       },
+       "pattern": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "root"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

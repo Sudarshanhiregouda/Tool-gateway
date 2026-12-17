@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: ${TOOLGATE_TEST_DB_URL:jdbc:postgresql://localhost:5432/toolgate_test}
+    username: ${TOOLGATE_DB_USER:toolgate}
+    password: ${TOOLGATE_DB_PASSWORD:toolgate}

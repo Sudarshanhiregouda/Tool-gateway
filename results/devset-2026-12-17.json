@@ -1,0 +1,127 @@
+{
+  "catalog" : "toolgate-devset-v1",
+  "tools" : 400,
+  "queries" : 395,
+  "seed" : 42,
+  "results" : [ {
+    "poolSize" : 10,
+    "mode" : "keyword",
+    "queries" : 395,
+    "hitAt1" : 0.8557,
+    "hitAt5" : 0.9165,
+    "hitAt10" : 0.9165,
+    "mrr" : 0.8848,
+    "p50Ms" : 0.4441,
+    "p95Ms" : 0.6003
+  }, {
+    "poolSize" : 10,
+    "mode" : "vector",
+    "queries" : 395,
+    "hitAt1" : 0.9114,
+    "hitAt5" : 0.9949,
+    "hitAt10" : 1.0,
+    "mrr" : 0.9506,
+    "p50Ms" : 3.6135,
+    "p95Ms" : 7.5491
+  }, {
+    "poolSize" : 10,
+    "mode" : "hybrid",
+    "queries" : 395,
+    "hitAt1" : 0.9038,
+    "hitAt5" : 0.9975,
+    "hitAt10" : 1.0,
+    "mrr" : 0.9483,
+    "p50Ms" : 3.9904,
+    "p95Ms" : 8.1157
+  }, {
+    "poolSize" : 50,
+    "mode" : "keyword",
+    "queries" : 395,
+    "hitAt1" : 0.7443,
+    "hitAt5" : 0.9063,
+    "hitAt10" : 0.9241,
+    "mrr" : 0.8197,
+    "p50Ms" : 0.3691,
+    "p95Ms" : 0.6253
+  }, {
+    "poolSize" : 50,
+    "mode" : "vector",
+    "queries" : 395,
+    "hitAt1" : 0.8025,
+    "hitAt5" : 0.9646,
+    "hitAt10" : 0.9873,
+    "mrr" : 0.8717,
+    "p50Ms" : 3.2404,
+    "p95Ms" : 7.0565
+  }, {
+    "poolSize" : 50,
+    "mode" : "hybrid",
+    "queries" : 395,
+    "hitAt1" : 0.7899,
+    "hitAt5" : 0.9848,
+    "hitAt10" : 0.9949,
+    "mrr" : 0.8747,
+    "p50Ms" : 3.561,
+    "p95Ms" : 6.742
+  }, {
+    "poolSize" : 100,
+    "mode" : "keyword",
+    "queries" : 395,
+    "hitAt1" : 0.6633,
+    "hitAt5" : 0.8835,
+    "hitAt10" : 0.9114,
+    "mrr" : 0.7528,
+    "p50Ms" : 0.4095,
+    "p95Ms" : 0.7635
+  }, {
+    "poolSize" : 100,
+    "mode" : "vector",
+    "queries" : 395,
+    "hitAt1" : 0.7139,
+    "hitAt5" : 0.9316,
+    "hitAt10" : 0.9646,
+    "mrr" : 0.8085,
+    "p50Ms" : 3.7555,
+    "p95Ms" : 7.6733
+  }, {
+    "poolSize" : 100,
+    "mode" : "hybrid",
+    "queries" : 395,
+    "hitAt1" : 0.7266,
+    "hitAt5" : 0.9468,
+    "hitAt10" : 0.9823,
+    "mrr" : 0.8211,
+    "p50Ms" : 4.1338,
+    "p95Ms" : 7.9981
+  }, {
+    "poolSize" : 400,
+    "mode" : "keyword",
+    "queries" : 395,
+    "hitAt1" : 0.5165,
+    "hitAt5" : 0.8076,
+    "hitAt10" : 0.8785,
+    "mrr" : 0.6286,
+    "p50Ms" : 0.5988,
+    "p95Ms" : 0.8673
+  }, {
+    "poolSize" : 400,
+    "mode" : "vector",
+    "queries" : 395,
+    "hitAt1" : 0.562,
+    "hitAt5" : 0.8532,
+    "hitAt10" : 0.919,
+    "mrr" : 0.6879,
+    "p50Ms" : 4.1305,
+    "p95Ms" : 5.8834
+  }, {
+    "poolSize" : 400,
+    "mode" : "hybrid",
+    "queries" : 395,
+    "hitAt1" : 0.5899,
+    "hitAt5" : 0.8759,
+    "hitAt10" : 0.9392,
+    "mrr" : 0.7079,
+    "p50Ms" : 4.8387,
+    "p95Ms" : 6.8432
+  } ]
+}
